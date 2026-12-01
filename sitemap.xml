@@ -85,6 +85,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nandomunoz.github.io/proyectos/cole/"/>
   </url>
   <url>
+    <loc>https://nandomunoz.github.io/proyectos/mockdata/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nandomunoz.github.io/proyectos/mockdata/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nandomunoz.github.io/projects/mockdata/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nandomunoz.github.io/proyectos/mockdata/"/>
+  </url>
+  <url>
+    <loc>https://nandomunoz.github.io/projects/mockdata/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nandomunoz.github.io/proyectos/mockdata/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nandomunoz.github.io/projects/mockdata/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nandomunoz.github.io/proyectos/mockdata/"/>
+  </url>
+  <url>
     <loc>https://nandomunoz.github.io/proyectos/ares-api/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://nandomunoz.github.io/proyectos/ares-api/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nandomunoz.github.io/projects/ares-api/"/>
