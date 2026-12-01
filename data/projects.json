@@ -223,6 +223,40 @@
     }
   },
   {
+    "id": "mockdata",
+    "name": "MockData",
+    "year": 2026,
+    "tech": [
+      "JavaScript",
+      "HTML",
+      "Web Components",
+      "Node.js",
+      "LUZ"
+    ],
+    "demo": "https://nandomunoz.com/mockdata/",
+    "repo": "https://github.com/nandomunoz/mockdata",
+    "es": {
+      "kicker": "Datos ficticios para QA",
+      "body": [
+        "MockData genera datos ficticios para quien prueba software: eliges un país y los campos, decides si los documentos, las cuentas y los teléfonos deben ser imposibles, válidos o inválidos, mezclas casos límite y exportas.",
+        "Son 96 campos en 11 categorías. España, Estados Unidos y Reino Unido están completos, con sus documentos de identidad y el dígito de control bien calculado, y otros once países en nivel básico, entre ellos Arabia Saudí, Emiratos Árabes Unidos, Egipto y Marruecos, con nombres, ciudades y calles en árabe.",
+        "Por defecto los documentos tienen el formato correcto pero son imposibles, así que no pueden pertenecer a nadie. También hay perfiles de personas completas y tablas relacionadas, con sus claves foráneas, y se exporta a 20 formatos, de JSON, CSV y SQL a Excel y Parquet.",
+        "La web y la terminal comparten el mismo núcleo: con la misma configuración y la misma semilla dan los mismos bytes. La interfaz está hecha con web components y LUZ, sin dependencias ni paso de compilación; todo se genera en el navegador y la página no hace peticiones a terceros.",
+        "Está en español, inglés y árabe, con tema claro, oscuro y de alto contraste, y es software libre con licencia AGPL. No anonimiza datos reales ni consulta registros oficiales: un número válido solo pasa el algoritmo de control."
+      ]
+    },
+    "en": {
+      "kicker": "Fake data for QA",
+      "body": [
+        "MockData generates fictional data for people who test software: you pick a country and the fields, decide whether documents, accounts and phone numbers should be impossible, valid or invalid, mix in edge cases and export.",
+        "There are 96 fields in 11 categories. Spain, the United States and the United Kingdom are complete, with their identity documents and the check digit worked out properly, and eleven more countries are at a basic level, among them Saudi Arabia, the United Arab Emirates, Egypt and Morocco, with names, cities and streets in Arabic.",
+        "By default documents have the right format but are impossible, so they cannot belong to anyone. There are also complete person profiles and related tables with their foreign keys, and it exports to 20 formats, from JSON, CSV and SQL to Excel and Parquet.",
+        "The web page and the terminal share the same core: with the same configuration and the same seed they give the same bytes. The interface is built with web components and LUZ, with no dependencies and no build step; everything is generated in the browser and the page makes no requests to third parties.",
+        "It comes in Spanish, English and Arabic, with light, dark and high-contrast themes, and is free software under the AGPL licence. It does not anonymise real data or query official registers: a “valid” number only passes the check algorithm."
+      ]
+    }
+  },
+  {
     "id": "ares-api",
     "name": "Ares API",
     "year": 2026,

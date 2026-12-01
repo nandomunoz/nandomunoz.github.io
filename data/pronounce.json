@@ -103,7 +103,10 @@
     "Cloudflare Workers": "Claudfler Uórquers",
     "Cloudflare": "Claudfler",
     "Worker": "Uórquer",
-    "1.º": "primero"
+    "1.º": "primero",
+    "MockData": "Mocdeita",
+    "AGPL": "a ge pe ele",
+    "web components": "ueb components"
   },
   "en": {
     "Fernando Muñoz": "Fernando Moonyoth",
@@ -146,6 +149,8 @@
     "Redux Toolkit": "Redux Toolkit",
     "Vitest": "Vee-test",
     "nandomunoz": "nando Moonyoth",
-    "soynandomunoz": "soy nando Moonyoth"
+    "soynandomunoz": "soy nando Moonyoth",
+    "MockData": "Mock Data",
+    "AGPL": "A G P L"
   }
 }

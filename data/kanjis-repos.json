@@ -1,7 +1,7 @@
 {
   "source": "gh repo list nandomunoz (nombre, descripción, lenguaje y topics; no se ha leído el código)",
   "note": "inferred: true = el repo no tiene descripción y el kanji se ha elegido por el nombre y el lenguaje",
-  "count": 61,
+  "count": 62,
   "repos": [
     {
       "repo": "nandomunoz.github.io",
@@ -1406,6 +1406,29 @@
         "text": "野獣",
         "romaji": "yajū",
         "meaning": "bestia salvaje"
+      }
+    },
+    {
+      "repo": "mockdata",
+      "url": "https://github.com/nandomunoz/mockdata",
+      "fork": false,
+      "archived": false,
+      "inferred": false,
+      "kanji": {
+        "char": "模",
+        "on": [
+          "mo",
+          "bo"
+        ],
+        "kun": [],
+        "meaning": "imitación, modelo",
+        "meaning_en": "imitation, model",
+        "reason": "Datos que imitan a los reales sin serlo: un generador de datos de prueba («mock»)"
+      },
+      "alternative": {
+        "text": "模擬",
+        "romaji": "mogi",
+        "meaning": "simulación"
       }
     }
   ]
