@@ -21,6 +21,7 @@
     "seo": "node tools/seo-check.mjs"
   },
   "dependencies": {
+    "@astrojs/markdown-satteri": "0.4.10",
     "@luz-ds/catalog": "0.4.1",
     "@luz-ds/core": "0.4.1",
     "@luz-ds/tokens": "0.4.1",
