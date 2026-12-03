@@ -4,6 +4,9 @@
 // no plugins, no <base> tricks. It cannot do frame-ancestors, report-uri or sandbox (they are ignored in a meta).
 // Runs after `astro build` (npm run build). Reads every .html, hashes the inline classic and module scripts, writes the
 // policy right after <meta charset>, before everything else in <head> (a policy only counts for what comes after it).
+// Trust boundary: EVERY inline script present in dist/ at build time is hashed and so allowed. The CSP stops scripts injected
+// at run time, not ones that are already in the source (a raw <script> in a post's Markdown, a dependency that emits one).
+// So review any inline <script> that enters src/ or the posts: the number of hashed scripts is logged at the end.
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
