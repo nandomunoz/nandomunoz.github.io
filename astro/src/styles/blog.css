@@ -21,7 +21,10 @@
 
 /* category chips: a row you can swipe on a phone */
 .chips { margin: 0 calc(-1 * var(--gut)) 4rem; overflow-x: auto; scrollbar-width: none; }
-.chips ul { list-style: none; margin: 0; padding: .25rem var(--gut); display: flex; gap: .5rem; width: max-content; }
+/* a stylesheet puts a margin above every li after the first (for lists in running text); in this row that margin pushed
+   the second chip and the links 8px down, so the first looked raised */
+.chips ul { list-style: none; margin: 0; padding: .25rem var(--gut); display: flex; align-items: center; gap: .5rem; width: max-content; }
+.chips li, .chips li + li { display: flex; margin: 0; }
 .chips a {
   display: inline-flex; gap: .4rem; align-items: baseline; padding: .6rem .85rem; text-decoration: none;
   font: 600 .72rem/1 var(--mono); text-transform: uppercase; letter-spacing: .16em; color: var(--mute);
