@@ -18,7 +18,7 @@ The rest needs telling slowly, because the real story has less of a VIP box abou
 
 ## The row number, carved in marble
 
-Picture the Flavian Amphitheatre packed to the rafters. So that nobody slipped into a place that was not theirs, the Romans carved labels on the front of the steps of each sector: here the knights, here the public guests, here the children’s tutors. It was, more or less, the row and seat on your ticket, only carved to last for centuries. The epigraphist Silvia Orlandi explains it; in 2004 she published the reference edition of these inscriptions, *Epigrafia anfiteatrale dell'Occidente Romano*.
+Picture the Flavian Amphitheatre packed to the rafters. So that nobody slipped into a place that was not theirs, the Romans carved labels on the front of the steps of each sector: here the knights, here the public guests, here the children’s tutors. It was, more or less, the row and seat on your ticket, only carved to last for centuries. The epigraphist [Silvia Orlandi](https://archeologiavocidalpassato.com/2021/02/03/storie-dal-colosseo-lezioni-di-epigrafia-nel-secondo-di-quattro-appuntamenti-con-lepigrafista-silvia-orlandi-scopriamo-le-iscrizioni-che-ci-raccontano-come-era-organizzata/) explains it; in 2004 she published the reference edition of these inscriptions, *Epigrafia anfiteatrale dell'Occidente Romano*.
 
 Among all those labels there are two that are close to home. One reads *Gaditanorum*. The other, broken, *Gaditan[orum]* (the square brackets mark what has been lost). Anyone who wants to look them up will find them catalogued as **CIL VI 32098l** and **CIL VI 32098m**, and in the EDR database as EDR100772 and EDR100682.
 
