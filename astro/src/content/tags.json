@@ -58,5 +58,23 @@
     "es": "Asistentes de código",
     "en": "Coding assistants",
     "ar": "مساعدات البرمجة"
+  },
+  {
+    "id": "historia",
+    "es": "Historia",
+    "en": "History",
+    "ar": "التاريخ"
+  },
+  {
+    "id": "epigrafia",
+    "es": "Epigrafía",
+    "en": "Epigraphy",
+    "ar": "علم النقوش"
+  },
+  {
+    "id": "cadiz",
+    "es": "Cádiz",
+    "en": "Cádiz",
+    "ar": "قادس"
   }
 ]
