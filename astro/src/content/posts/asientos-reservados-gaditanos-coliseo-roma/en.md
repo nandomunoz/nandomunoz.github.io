@@ -7,7 +7,7 @@ tags: ["historia","epigrafia","cadiz"]
 lang: "en"
 translated: true
 original: "https://nandomunoz.com/blog/asientos-reservados-gaditanos-coliseo-roma/"
-cover: {"src":"./cover.jpg","tone":"./cover.tone.webp","w":1600,"h":667,"alt":"Tiers of the Colosseum in Rome: steps of white and grey marble blocks, some with traces of carved letters, between reddish brick walls","credit":"Rabax63, CC BY-SA 4.0, via Wikimedia Commons. Colosseum tiers with reused seat blocks; not the place of the Cádiz blocks."}
+cover: {"src":"./cover.jpg","tone":"./cover.tone.webp","w":1600,"h":667,"alt":"Tiers of the Colosseum in Rome: steps of white and grey marble blocks, some with traces of carved letters, between reddish brick walls","credit":"Rabax63, CC BY-SA 4.0, via Wikimedia Commons (cropped). Tiers by the east entrance of the Colosseum with reused seat blocks; according to Commons, the two blocks from Cádiz are the ones in the top row."}
 ---
 
 If you are from Cádiz, you will have heard it at some point, said with that pride that comes naturally to us: «We have reserved seats in the Colosseum in Rome». And sometimes it comes with extras: that they were the good ones, that they were discovered only recently, that if you go to Rome you can sit in them.
@@ -18,49 +18,49 @@ The rest needs telling slowly, because the real story has less of a VIP box abou
 
 ## The row number, carved in marble
 
-Picture the Flavian Amphitheatre packed to the rafters. So that nobody slipped into a place that was not theirs, the Romans carved labels on the front of the steps of each sector: here the knights, here the public guests, here the children’s tutors. It was, more or less, the row and seat on your ticket, only carved to last for centuries. The epigraphist [Silvia Orlandi](https://archeologiavocidalpassato.com/2021/02/03/storie-dal-colosseo-lezioni-di-epigrafia-nel-secondo-di-quattro-appuntamenti-con-lepigrafista-silvia-orlandi-scopriamo-le-iscrizioni-che-ci-raccontano-come-era-organizzata/) explains it; in 2004 she published the reference edition of these inscriptions, *Epigrafia anfiteatrale dell'Occidente Romano*.
+Picture the Flavian Amphitheatre packed to the rafters. So that nobody slipped into a place that was not theirs, the Romans carved labels on the front of the steps of each sector: here the knights, here the public guests, here the children’s tutors. It was, more or less, the sector on your ticket: a stretch of seating reserved for a group, only carved to last for centuries. The epigraphist [Silvia Orlandi](https://archeologiavocidalpassato.com/2021/02/03/storie-dal-colosseo-lezioni-di-epigrafia-nel-secondo-di-quattro-appuntamenti-con-lepigrafista-silvia-orlandi-scopriamo-le-iscrizioni-che-ci-raccontano-come-era-organizzata/) explains it; her 2004 catalogue, *Epigrafia anfiteatrale dell'Occidente Romano*, is the reference edition of these inscriptions (there is a [page on Amphi-Theatrum](https://amphi-theatrum.de/1706.html) based on it).
 
 Among all those labels there are two that are close to home. One reads *Gaditanorum*. The other, broken, *Gaditan[orum]* (the square brackets mark what has been lost). Anyone who wants to look them up will find them catalogued as **CIL VI 32098l** and **CIL VI 32098m**, and in the EDR database as EDR100772 and EDR100682.
 
 <figure class="pull"><blockquote><p><em>Gaditanorum</em>: «of the people of Cádiz».</p></blockquote></figure>
 
-With an «o», by the way. It goes round written as «gaditanurum», and that is not what the stone says.
+With an «o», by the way. Some people write it wrongly («gaditanurum», «gadinatorum»), and that is not what the stone says.
 
 ## VIP? Depends who you compare yourself with
 
-Here comes the first bucket of cold water. The Colosseum was a social pyramid made of tiers. Right at the bottom, next to the arena, the *podium*: seven tiers beside the imperial boxes, for senators and magistrates. Above it, the *cavea*, by floors: first the Roman knights and the leading citizens; higher up, other groups; and at the very top, the plebs.
+Here comes the first bucket of cold water. The Colosseum was a social pyramid made of tiers. Right at the bottom, next to the arena, the *podium*, a platform next to the arena and the imperial boxes, for senators and magistrates. Above it, the *cavea*, by floors: first the Roman knights and the leading citizens; higher up, other groups; and at the very top, the plebs.
 
-Our two labels are not in the *podium*. They belong to the CIL VI 32098 series, the **non-senatorial** inscriptions: knights, guests, clients, tutors, *praetextati*. A study in *Papers of the British School at Rome* places the people of Cádiz alongside the clients who came from colonies and municipalities under Rome’s jurisdiction.
+Our two labels are not in the *podium*. They belong to the CIL VI 32098 series, which groups knights, guests, clients, tutors and *praetextati*, but not senators. A study in *Papers of the British School at Rome* places the people of Cádiz alongside the clients who came from colonies and municipalities under Rome’s jurisdiction.
 
 Front row, strictly speaking, it was not.
 
 And in which sector, exactly? Nobody knows. Many of these blocks were taken down and reused in other works (archaeologists call them *spolia*) or put back when the tiers were restored. The stone keeps the name, but not the place.
 
-Mind you, we were not the only ones either. A local blog went as far as writing that it is «the only inscription in the whole Colosseum reserving seats for the citizens of a municipality», and none of the academic sources I have read backs it up. On those same steps there are other collective reservations, such as the *Loca Abentiorum* or the *Loca Reburiorum*. We shared the tier with neighbours.
+Mind you, we were not the only ones either. It is usually said to be the only known reservation in the name of a city, and the professors of the University of Cádiz repeat it. That may be true of what survives, but it does not prove there were no others. What there certainly are, on those same steps, are other collective reservations, such as the *Loca Abentiorum* or the *Loca Reburiorum*. We shared the steps with other groups.
 
 ## So what is special about it?
 
-That a city at the other end of the Mediterranean had its name carved into the largest amphitheatre of the Empire. The study in *Papers of the British School at Rome* calls it exceptional evidence of the international character of the Colosseum’s public.
+That a city at the other end of the Mediterranean had its name carved into the largest amphitheatre of the Empire. For the professors of the University of Cádiz it is an exceptional case: no other reservation in the name of a city outside Rome is known.
 
 <figure class="pull"><blockquote><p>Not VIP. But with our own name on it.</p></blockquote></figure>
 
-And it did not come out of nowhere. Pliny, Martial and Strabo already wrote about Gades and its merchants, and epigraphy keeps the trace of associations such as the *Societas Cetariorum Gaditanorum*, of people from Cádiz who made their living from fish. With all that on the table, a study published by Brill puts forward a hypothesis (and that is what it is, a hypothesis, not a fact): that there was a *statio* in Rome, a kind of seat or common house, for the people of Hispania, perhaps only for those of Cádiz or of Baetica.
+And it did not come out of nowhere. Pliny and Martial already wrote about the dancers of Gades, and Strabo about its merchants and salt-fish makers. With that weight in Rome, a study published by Brill puts forward a hypothesis (and that is what it is, a hypothesis, not a fact): that there was a *statio* in Rome, a kind of seat or common house, for the people of Hispania, perhaps only for those of Cádiz or of Baetica.
 
-Ours, besides, was not only a trade in salted fish. One of Rome’s three theatres, the *Theatrum Balbi*, was built by a man from Cádiz, Balbus, the same man who promoted the Roman theatre of his home city, as the professors of the University of Cádiz recalled. To my mind, that explains better than anything why there was room for us in Rome: we had been making ourselves noticed for a long time.
+Ours, besides, was not only a trade in salted fish. One of Rome’s three theatres, the *Theatrum Balbi*, was built by a man from Cádiz, Lucius Cornelius Balbus the Younger, the same man who promoted the Roman theatre of his home city, as the professors of the University of Cádiz recalled. To my mind, that explains better than anything why there was room for us in Rome: we had been making ourselves noticed for a long time.
 
 ## The discovery that had already been discovered
 
-In June 2010, the *Diario de Cádiz* ran a headline saying that researchers from the University of Cádiz had found the two inscriptions in the Colosseum. Imagine the joy in the city. The next day the paper qualified it: professors Alicia Arévalo and Darío Bernal Casasola had gone to Rome to study inscriptions documented since 1939.
+In June 2010, the *Diario de Cádiz* ran a headline saying that researchers from the University of Cádiz had found the two inscriptions in the Colosseum. Imagine the joy in the city. Later the paper qualified it: professors Alicia Arévalo and Darío Bernal Casasola had gone to Rome to study inscriptions that were already known.
 
-And it was not even 1939. The stones were already in the *Corpus Inscriptionum Latinarum*, and a Rome archaeological bulletin citing bibliography from 1869 transcribes both and notes that they could be seen. Orlandi edited them again in 2004.
+And known they were. The stones were already in the *Corpus Inscriptionum Latinarum*, and the 1880 *Bullettino della Commissione archeologica comunale di Roma* transcribes both and notes that «ambedue questi sedili sono osservabili» (both these seats can be seen). Orlandi edited them again in 2004.
 
 What was new in 2010 was not the inscriptions. It was that in Cádiz we started talking about them.
 
 ## If you go to Rome, look at the steps
 
-The blocks are still there. There are photographs from the archive of the Landesarchäologie in Mainz, uploaded to Wikimedia, that show both inscriptions; and guides such as Cosa Vedere a Roma or blogs such as Cosas de Córdoba show tiers where *Gaditanorum* can be read.
+The blocks are still there. On Wikimedia Commons there is a [photo by Rabax63](https://commons.wikimedia.org/wiki/File:Kolosseum_Sitzplatzinschriften_(Spolien).jpg), taken in 2016 on the tiers by the east entrance, in which both inscriptions are labelled with data from the Landesarchäologie in Mainz. It is the cover photo of this article: the two blocks from Cádiz are the ones in the top row. And guides such as Cosa Vedere a Roma or blogs such as Cosas de Córdoba show tiers where *Gaditanorum* can be read.
 
-What I have not managed to find is the practical detail. The official website of the Parco Archeologico del Colosseo explains opening times, tickets and routes, but does not say at what point of the route, on what level or in what room those two stones are today. So if you go, you will have to search patiently and look closely at the steps. And if you find them, tell me: I would love to know.
+What I have not managed to find is an official indication. The website of the Parco Archeologico del Colosseo explains opening times, tickets and routes, but does not say at what point of the route, on what level or in what room those two stones are today. The closest thing is that 2016 photo, and I do not know whether they are still exactly the same. So if you go, you will have to search patiently and look closely at the steps. And if you find them, tell me: I would love to know.
 
 ## A reserved seat, with our name on it
 
@@ -79,7 +79,6 @@ In Spanish:
 - La túnica de Neso: [Gaditanos en el Coliseo](https://latunicadeneso.wordpress.com/2010/06/26/gaditanos-en-el-coliseo/) (26 June 2010).
 - Cosas de Córdoba: [Gadinatorum](https://cosasdecordoba.com/gadinatorum/).
 - Andalucía Información: [«Vengo de Gades, ¿mis asientos?»](https://www.andaluciainformacion.es/cadiz/vengo-de-gades-mis-asientos/201907282012342157384.html).
-- Liceus: [Theatrum Balbi, el teatro romano de Cádiz](https://www.liceus.com/theatrum-balbi-teatro-romano-cadiz/).
 - Parco Archeologico del Colosseo: [official website](https://colosseo.it/es/) and [routes](https://colosseo.it/es/percorsi/) (in Spanish).
 
 In other languages:
@@ -88,8 +87,8 @@ In other languages:
 - Brill: [Documenting Hispanic Immigrants in Italia, Gallia, and Britannia](https://brill.com/view/book/edcoll/9789004382886/BP000028.xml) ([post-peer-review version on Zenodo](https://zenodo.org/records/14727230)).
 - Amphi-Theatrum: [Inschriften](https://amphi-theatrum.de/1706.html), based on Orlandi’s catalogue (in German).
 - Silvia Orlandi, epigraphy lessons: [Storie dal Colosseo](https://archeologiavocidalpassato.com/tag/storie-dal-colosseo-lezioni-di-epigrafia/) (in Italian).
-- *Bullettino della Commissione archeologica comunale di Roma*: [full text on the Internet Archive](https://archive.org/stream/bullettinodella00romagoog/bullettinodella00romagoog_djvu.txt) (in Italian).
-- Wikipedia (Commons file): [Kolosseum Sitzplatzinschriften (Spolien)](https://de.wikipedia.org/wiki/Datei:Kolosseum_Sitzplatzinschriften_(Spolien).jpg), by Rabax63 (CC BY-SA 4.0), the cover photo of this article.
+- *Bullettino della Commissione archeologica comunale di Roma*: [full text on the Internet Archive](https://archive.org/stream/bullettinodella00romagoog/bullettinodella00romagoog_djvu.txt), vol. VIII (1880), no. 232, p. 277 (in Italian).
+- Wikimedia Commons: [Kolosseum Sitzplatzinschriften (Spolien)](https://commons.wikimedia.org/wiki/File:Kolosseum_Sitzplatzinschriften_(Spolien).jpg), by Rabax63 ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)), the cover photo of this article, cropped.
 - Cosa vedere a Roma: [Colosseo, il simbolo di Roma nel mondo](https://www.cosavederearoma.com/colosseo/) (in Italian).
 
 *Checked on 7 December 2026.*
