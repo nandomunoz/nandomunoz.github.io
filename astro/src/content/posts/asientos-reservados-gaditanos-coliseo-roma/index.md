@@ -1,6 +1,6 @@
 ---
 title: "Los gaditanos tenemos asiento VIP en el coliseo romano"
-excerpt: "Se repite mucho que en el Coliseo hay grada reservada para los gaditanos. Es verdad, pero conviene afinar tres cosas: cómo se escribe, qué era de verdad y qué se puede ver hoy."
+excerpt: "En el Coliseo de Roma hay un trozo de grada con nuestro nombre grabado en la piedra. Ni era palco de senadores ni se descubrió en 2010, pero la historia de verdad es mejor que la leyenda."
 date: "2026-12-07"
 category: "historia-y-cultura"
 tags: ["historia","epigrafia","cadiz"]
@@ -10,57 +10,65 @@ original: "https://nandomunoz.com/blog/asientos-reservados-gaditanos-coliseo-rom
 cover: {"src":"./cover.jpg","tone":"./cover.tone.webp","w":1600,"h":667,"alt":"Gradas del Coliseo de Roma: peldaños de bloques de mármol blanco y gris, algunos con restos de letras grabadas, entre muros de ladrillo rojizo","credit":"Rabax63, CC BY-SA 4.0, vía Wikimedia Commons. Gradas del Coliseo con bloques de asiento reutilizados; no es el lugar de los bloques gaditanos."}
 ---
 
-Seguro que lo has oído alguna vez, o lo has leído en un titular con aire de hallazgo: en el Coliseo de Roma hay asientos reservados para los gaditanos. Suena a leyenda local, así que merece la pena mirar qué hay detrás.
+Si eres de Cádiz, lo habrás oído alguna vez, dicho con ese orgullo que nos sale solo: «En el Coliseo de Roma tenemos asiento reservado». Y a veces viene con extras: que era de los buenos, que lo descubrieron hace nada, que si vas a Roma te puedes sentar.
 
-**Es verdad.** Hay dos inscripciones en los peldaños del Anfiteatro Flavio que reservan sitio a los habitantes de Gades, la actual Cádiz. Pero la versión que corre por ahí se pasa de simpática en tres cosas: la palabra no es la que suele repetirse, aquello no era un palco VIP y tampoco fue un descubrimiento de este siglo.
+Lo primero es verdad. Está grabado en piedra, literalmente.
 
-## Qué dice exactamente la inscripción
+Lo demás hay que contarlo despacito, porque la historia de verdad tiene menos de palco y bastante más gracia.
 
-En el Coliseo, los asientos se señalaban con letras grabadas en el frente vertical de los escalones de cada sector, y esas letras decían a quién le tocaba sentarse allí. Lo explica la epigrafista Silvia Orlandi, que publicó en 2004 la edición de referencia de estas inscripciones, *Epigrafia anfiteatrale dell'Occidente Romano*.
+## El número de fila, tallado en mármol
 
-De las gaditanas se conservan dos, catalogadas en el *Corpus Inscriptionum Latinarum* como **CIL VI 32098l** y **CIL VI 32098m** (en la base de datos EDR son la EDR100772 y la EDR100682):
+Imagina el Anfiteatro Flavio a reventar. Para que nadie se colara donde no le tocaba, los romanos grababan rótulos en el frente de los escalones de cada sector: aquí los caballeros, aquí los huéspedes públicos, aquí los maestros de los niños. Era, más o menos, la fila y el asiento de tu entrada, solo que esculpido para los siglos. Lo explica la epigrafista Silvia Orlandi, que en 2004 publicó la edición de referencia de estas inscripciones, *Epigrafia anfiteatrale dell'Occidente Romano*.
 
-- La primera: *Gaditanorum*, con una posible continuación perdida.
-- La segunda, fragmentaria: *Gaditan[orum]*.
+Entre todos esos rótulos hay dos que nos tocan de cerca. Uno dice *Gaditanorum*. El otro, partido, *Gaditan[orum]* (los corchetes marcan lo que se ha perdido). Quien quiera buscarlos los tiene catalogados como **CIL VI 32098l** y **CIL VI 32098m**, y en la base de datos EDR como EDR100772 y EDR100682.
 
-Y aquí va el primer matiz: en las dos, el texto es *Gaditanorum*, con «o», no «gaditanurum» como se ve escrito a veces. Significa «de los gaditanos», es decir, de los habitantes de Gades.
+<figure class="pull"><blockquote><p><em>Gaditanorum</em>: «de los gaditanos».</p></blockquote></figure>
 
-## No era un palco VIP
+Con «o», por cierto. Por ahí circula escrito «gaditanurum», y no es lo que pone en la piedra.
 
-Es tentador pensar en una tribuna de honor para Cádiz, pero el Coliseo tenía una jerarquía muy rígida:
+## ¿VIP? Depende de con quién te compares
 
-- Lo más cerca de la arena era el *podium*, siete gradas junto a los palcos imperiales, para senadores y magistrados.
-- Por encima, la *cavea*, dividida en niveles: abajo, los caballeros romanos y personalidades eminentes; arriba, otros colectivos y la plebe.
+Aquí viene el primer jarro de agua fría. El Coliseo era una pirámide social hecha de gradas. Abajo del todo, pegado a la arena, el *podium*: siete gradas junto a los palcos imperiales, para senadores y magistrados. Encima, la *cavea*, por pisos: primero los caballeros romanos y la gente principal; más arriba, otros colectivos; y en lo más alto, la plebe.
 
-Los gaditanos no aparecen en el *podium*. Su inscripción pertenece a la serie del CIL VI 32098, que agrupa las inscripciones **no senatoriales** del graderío: caballeros, huéspedes públicos, clientes, maestros de niños, *praetextati*… Un estudio publicado en *Papers of the British School at Rome* los sitúa en ese mismo conjunto, junto a los clientes llegados de colonias y municipios bajo jurisdicción de Roma.
+Nuestros dos rótulos no están en el *podium*. Pertenecen a la serie del CIL VI 32098, la de las inscripciones **no senatoriales**: caballeros, huéspedes, clientes, maestros, *praetextati*. Un estudio de *Papers of the British School at Rome* coloca a los gaditanos junto a los clientes llegados de colonias y municipios bajo jurisdicción de Roma.
 
-Tampoco se sabe en qué sector estuvieron. Buena parte de las inscripciones de asientos del Coliseo se conservan en bloques movidos y reutilizados (lo que los arqueólogos llaman *spolia*) o recolocados en gradas restauradas, así que las fuentes abiertas no permiten decir a qué nivel exacto pertenecieron.
+Primera fila, lo que se dice primera fila, no era.
 
-¿Y la afirmación de que es «la única inscripción del coliseo que reserva asientos a los ciudadanos de un municipio»? Un blog local la difundió, pero ninguna fuente académica de las que he consultado la respalda. En esos mismos peldaños hay otras reservas colectivas, como los *Loca Abentiorum* o los *Loca Reburiorum*.
+¿Y en qué sector, exactamente? No se sabe. Muchos de estos bloques se desmontaron y se reutilizaron en otras obras (los arqueólogos los llaman *spolia*) o se recolocaron al restaurar las gradas. La piedra conserva el nombre, pero no el sitio.
 
-Que no sea un palco no le quita valor. Es una reserva con nombre propio para una ciudad provincial en el anfiteatro más grande del Imperio, y el estudio de *Papers of the British School at Rome* la califica de testimonio excepcional del carácter internacional del público del Coliseo.
+Ojo, que tampoco éramos los únicos. Un blog local llegó a escribir que es «la única inscripción en todo el coliseo relativa a la reserva de asientos a los ciudadanos de un municipio», y ninguna fuente académica de las que he leído lo respalda. En esos mismos peldaños hay otras reservas colectivas, como los *Loca Abentiorum* o los *Loca Reburiorum*. Compartíamos grada con vecinos.
 
-## Por qué tiene sentido que fuera Gades
+## Entonces, ¿qué tiene de especial?
 
-Un estudio de Brill (hay una versión posrevisión en Zenodo) parte de estas dos inscripciones y recuerda que Plinio, Marcial y Estrabón destacan la presencia de Gades y de sus comerciantes, y que la epigrafía registra agrupaciones como la *Societas Cetariorum Gaditanorum*. De ahí plantea una hipótesis, y conviene decirlo así, como hipótesis: que existiera en Roma una *statio* para los *Hispani*, quizá específicamente para los gaditanos o para los béticos.
+Pues que una ciudad del otro extremo del Mediterráneo tuviera su nombre tallado en el mayor anfiteatro del Imperio. El estudio de *Papers of the British School at Rome* lo llama un testimonio excepcional del carácter internacional del público del Coliseo.
 
-A ese peso económico se sumaba el político. Los profesores de la Universidad de Cádiz recuerdan que uno de los tres teatros de Roma, el *Theatrum Balbi*, lo levantó un ilustre gaditano que también promovió el teatro romano de su ciudad.
+<figure class="pull"><blockquote><p>VIP no. Con nombre propio, sí.</p></blockquote></figure>
 
-## ¿Un descubrimiento de 2010?
+Y no salió de la nada. Plinio, Marcial y Estrabón ya hablaban de Gades y de sus comerciantes, y la epigrafía guarda el rastro de asociaciones como la *Societas Cetariorum Gaditanorum*, de gaditanos que vivían del pescado. Con todo eso sobre la mesa, un estudio publicado por Brill plantea una hipótesis (y es eso, una hipótesis, no un hecho): que en Roma hubiera una *statio*, una especie de sede o casa común, para los hispanos, quizá solo para los gaditanos o para los béticos.
 
-En junio de 2010, el *Diario de Cádiz* publicó que investigadores de la UCA habían hallado los dos epígrafes en el Coliseo. Al día siguiente aclaró que los profesores Alicia Arévalo y Darío Bernal Casasola habían viajado a Roma a estudiar unas inscripciones que ya estaban documentadas desde 1939.
+Lo nuestro, además, no era solo vender salazones. Uno de los tres teatros de Roma, el *Theatrum Balbi*, lo levantó un gaditano, Balbo, el mismo que impulsó el teatro romano de su ciudad, como recordaban los profesores de la Universidad de Cádiz. A mi juicio, eso explica mejor que nada por qué en Roma había sitio para nosotros: llevábamos tiempo haciéndonos notar.
 
-Y aún eran más viejas. Ya figuraban en el CIL VI 32098 y en repertorios italianos anteriores: un volumen del boletín arqueológico de Roma que cita bibliografía de 1869 transcribe *GADITANORVM* en un caso y *GADITANorum* en otro, e indica que ambos asientos se podían ver. Orlandi las reeditó en 2004. Lo nuevo de 2010 fue que se hablara de ellas en Cádiz, no que existieran.
+## El descubrimiento que ya estaba descubierto
 
-## ¿Se pueden ver hoy?
+En junio de 2010, el *Diario de Cádiz* tituló que investigadores de la UCA habían hallado los dos epígrafes en el Coliseo. Imagínate la alegría en la ciudad. Al día siguiente, el periódico lo matizó: los profesores Alicia Arévalo y Darío Bernal Casasola habían ido a Roma a estudiar unas inscripciones documentadas desde 1939.
 
-Las piezas se conservan: hay fotografías del archivo alemán de la Landesarchäologie de Maguncia, subidas a Wikimedia, de inscripciones de asientos reutilizadas como *spolia* en el Coliseo, y acreditan que tanto la 32098l como la 32098m han llegado hasta hoy. Guías digitales como Cosa Vedere a Roma y blogs como Cosas de Córdoba muestran gradas donde se lee *Gaditanorum*.
+Y ni siquiera era 1939. Las piedras ya estaban en el *Corpus Inscriptionum Latinarum*, y un boletín arqueológico de Roma que cita bibliografía de 1869 transcribe las dos y deja anotado que se podían ver. Orlandi volvió a editarlas en 2004.
 
-Lo que no he encontrado es la información práctica. La web oficial del Parco Archeologico del Colosseo da horarios, entradas e itinerarios generales, pero no dice en qué punto del recorrido, en qué nivel del graderío o en qué sala se exponen hoy estos dos bloques. Si vas, no te prometo que los encuentres a la primera, y si los ves, me encantará saberlo.
+Lo nuevo en 2010 no fueron las inscripciones. Fue que en Cádiz empezáramos a hablar de ellas.
 
-## Lo que me quedo
+## Si vas a Roma, mira los escalones
 
-Las inscripciones *Gaditanorum* son auténticas y sólidas. No son un palco senatorial ni un hallazgo del siglo XXI, pero demuestran que los gaditanos tuvieron asientos reservados con su nombre en el mayor anfiteatro del Imperio romano, y que esos bloques inscritos han llegado hasta nosotros. Cádiz, como casi siempre, ya estaba en medio del mundo.
+Los bloques siguen ahí. Hay fotografías del archivo de la Landesarchäologie de Maguncia, subidas a Wikimedia, que muestran las dos inscripciones; y guías como Cosa Vedere a Roma o blogs como Cosas de Córdoba enseñan gradas donde se lee *Gaditanorum*.
+
+Lo que no he conseguido encontrar es el dato práctico. La web oficial del Parco Archeologico del Colosseo explica horarios, entradas e itinerarios, pero no dice en qué punto del recorrido, en qué nivel ni en qué sala están hoy esas dos piedras. Así que, si vas, toca buscar con calma y mirar mucho los escalones. Y si las encuentras, cuéntamelo, que me hace ilusión saberlo.
+
+## Asiento reservado, con nombre y apellido
+
+Volvamos a la frase del principio: ¿tenemos los gaditanos asiento VIP en el Coliseo?
+
+VIP, lo que se dice VIP, no: los senadores se sentaban más abajo. Pero hace siglos alguien en Roma grabó en mármol que un trozo de grada era «de los gaditanos», y esa piedra ha llegado hasta hoy. Para una ciudad al otro lado del Mediterráneo, no está nada mal.
+
+Cádiz, como casi siempre, ya estaba en medio del mundo.
 
 ## Fuentes
 

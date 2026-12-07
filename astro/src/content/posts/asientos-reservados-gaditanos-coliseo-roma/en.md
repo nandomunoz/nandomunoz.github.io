@@ -1,6 +1,6 @@
 ---
 title: "We people of Cádiz have a VIP seat in the Roman Colosseum"
-excerpt: "It is often said that the Colosseum has seats reserved for the people of Cádiz. It is true, but three things need sharpening: how it is spelt, what it really was and what can be seen today."
+excerpt: "In the Colosseum in Rome there is a stretch of seating with our name carved in the stone. It was no senators’ box and it was not discovered in 2010, but the real story beats the legend."
 date: "2026-12-07"
 category: "historia-y-cultura"
 tags: ["historia","epigrafia","cadiz"]
@@ -10,57 +10,65 @@ original: "https://nandomunoz.com/blog/asientos-reservados-gaditanos-coliseo-rom
 cover: {"src":"./cover.jpg","tone":"./cover.tone.webp","w":1600,"h":667,"alt":"Tiers of the Colosseum in Rome: steps of white and grey marble blocks, some with traces of carved letters, between reddish brick walls","credit":"Rabax63, CC BY-SA 4.0, via Wikimedia Commons. Colosseum tiers with reused seat blocks; not the place of the Cádiz blocks."}
 ---
 
-You have probably heard it at some point, or read it in a headline with an air of discovery: in the Colosseum in Rome there are seats reserved for the people of Cádiz. It sounds like a local legend, so it is worth looking at what lies behind it.
+If you are from Cádiz, you will have heard it at some point, said with that pride that comes naturally to us: «We have reserved seats in the Colosseum in Rome». And sometimes it comes with extras: that they were the good ones, that they were discovered only recently, that if you go to Rome you can sit in them.
 
-**It is true.** There are two inscriptions on the steps of the Flavian Amphitheatre that set aside a place for the inhabitants of Gades, present-day Cádiz. But the version going round is a little too charming in three respects: the word is not the one usually repeated, it was not a VIP box and it was not a discovery of this century either.
+The first part is true. It is carved in stone, literally.
 
-## What the inscription says exactly
+The rest needs telling slowly, because the real story has less of a VIP box about it and rather more charm.
 
-In the Colosseum, seats were marked with letters carved on the vertical face of the steps of each sector, and those letters said who was entitled to sit there. The epigraphist Silvia Orlandi, who published the reference edition of these inscriptions in 2004, *Epigrafia anfiteatrale dell'Occidente Romano*, explains it.
+## The row number, carved in marble
 
-Two survive for the people of Cádiz, catalogued in the *Corpus Inscriptionum Latinarum* as **CIL VI 32098l** and **CIL VI 32098m** (in the EDR database they are EDR100772 and EDR100682):
+Picture the Flavian Amphitheatre packed to the rafters. So that nobody slipped into a place that was not theirs, the Romans carved labels on the front of the steps of each sector: here the knights, here the public guests, here the children’s tutors. It was, more or less, the row and seat on your ticket, only carved to last for centuries. The epigraphist Silvia Orlandi explains it; in 2004 she published the reference edition of these inscriptions, *Epigrafia anfiteatrale dell'Occidente Romano*.
 
-- The first: *Gaditanorum*, with a possible continuation lost.
-- The second, fragmentary: *Gaditan[orum]*.
+Among all those labels there are two that are close to home. One reads *Gaditanorum*. The other, broken, *Gaditan[orum]* (the square brackets mark what has been lost). Anyone who wants to look them up will find them catalogued as **CIL VI 32098l** and **CIL VI 32098m**, and in the EDR database as EDR100772 and EDR100682.
 
-And here is the first point: in both, the text is *Gaditanorum*, with an «o», not «gaditanurum» as is sometimes written. It means «of the people of Cádiz», that is, of the inhabitants of Gades.
+<figure class="pull"><blockquote><p><em>Gaditanorum</em>: «of the people of Cádiz».</p></blockquote></figure>
 
-## It was not a VIP box
+With an «o», by the way. It goes round written as «gaditanurum», and that is not what the stone says.
 
-It is tempting to imagine a box of honour for Cádiz, but the Colosseum had a very rigid hierarchy:
+## VIP? Depends who you compare yourself with
 
-- Closest to the arena was the *podium*, seven tiers beside the imperial boxes, for senators and magistrates.
-- Above it, the *cavea*, divided into levels: below, Roman knights and eminent figures; above, other groups and the plebs.
+Here comes the first bucket of cold water. The Colosseum was a social pyramid made of tiers. Right at the bottom, next to the arena, the *podium*: seven tiers beside the imperial boxes, for senators and magistrates. Above it, the *cavea*, by floors: first the Roman knights and the leading citizens; higher up, other groups; and at the very top, the plebs.
 
-The people of Cádiz do not appear in the *podium*. Their inscription belongs to the CIL VI 32098 series, which groups the **non-senatorial** inscriptions of the seating: knights, public guests, clients, children’s tutors, *praetextati*… A study published in *Papers of the British School at Rome* places them in that same set, alongside clients who came from colonies and municipalities under Rome’s jurisdiction.
+Our two labels are not in the *podium*. They belong to the CIL VI 32098 series, the **non-senatorial** inscriptions: knights, guests, clients, tutors, *praetextati*. A study in *Papers of the British School at Rome* places the people of Cádiz alongside the clients who came from colonies and municipalities under Rome’s jurisdiction.
 
-Nor is it known in which sector they sat. A good part of the Colosseum’s seat inscriptions survive in blocks that were moved and reused (what archaeologists call *spolia*) or put back in restored tiers, so the open sources do not allow us to say exactly which level they belonged to.
+Front row, strictly speaking, it was not.
 
-And the claim that it is «the only inscription in the whole Colosseum reserving seats for the citizens of a municipality»? A local blog spread it, but none of the academic sources I have consulted backs it up. On those same steps there are other collective reservations, such as the *Loca Abentiorum* or the *Loca Reburiorum*.
+And in which sector, exactly? Nobody knows. Many of these blocks were taken down and reused in other works (archaeologists call them *spolia*) or put back when the tiers were restored. The stone keeps the name, but not the place.
 
-That it is not a box takes nothing from its value. It is a reservation in a city’s own name, for a provincial city, in the largest amphitheatre of the Empire, and the study in *Papers of the British School at Rome* calls it exceptional evidence of the international character of the Colosseum’s public.
+Mind you, we were not the only ones either. A local blog went as far as writing that it is «the only inscription in the whole Colosseum reserving seats for the citizens of a municipality», and none of the academic sources I have read backs it up. On those same steps there are other collective reservations, such as the *Loca Abentiorum* or the *Loca Reburiorum*. We shared the tier with neighbours.
 
-## Why it makes sense that it was Gades
+## So what is special about it?
 
-A study from Brill (there is a post-peer-review version on Zenodo) starts from these two inscriptions and recalls that Pliny, Martial and Strabo stress the presence of Gades and its merchants, and that epigraphy records groups such as the *Societas Cetariorum Gaditanorum*. From there it puts forward a hypothesis, and it should be called one: that there was a *statio* in Rome for the *Hispani*, perhaps specifically for the people of Cádiz or for the Baetici.
+That a city at the other end of the Mediterranean had its name carved into the largest amphitheatre of the Empire. The study in *Papers of the British School at Rome* calls it exceptional evidence of the international character of the Colosseum’s public.
 
-Political weight was added to that economic weight. The professors of the University of Cádiz recall that one of Rome’s three theatres, the *Theatrum Balbi*, was built by an illustrious man of Gades who also promoted the Roman theatre of his home city.
+<figure class="pull"><blockquote><p>Not VIP. But with our own name on it.</p></blockquote></figure>
 
-## A discovery of 2010?
+And it did not come out of nowhere. Pliny, Martial and Strabo already wrote about Gades and its merchants, and epigraphy keeps the trace of associations such as the *Societas Cetariorum Gaditanorum*, of people from Cádiz who made their living from fish. With all that on the table, a study published by Brill puts forward a hypothesis (and that is what it is, a hypothesis, not a fact): that there was a *statio* in Rome, a kind of seat or common house, for the people of Hispania, perhaps only for those of Cádiz or of Baetica.
 
-In June 2010, the *Diario de Cádiz* reported that researchers from the University of Cádiz had found the two inscriptions in the Colosseum. The next day it clarified that professors Alicia Arévalo and Darío Bernal Casasola had travelled to Rome to study inscriptions that had been documented since 1939.
+Ours, besides, was not only a trade in salted fish. One of Rome’s three theatres, the *Theatrum Balbi*, was built by a man from Cádiz, Balbus, the same man who promoted the Roman theatre of his home city, as the professors of the University of Cádiz recalled. To my mind, that explains better than anything why there was room for us in Rome: we had been making ourselves noticed for a long time.
 
-And they were older still. They already appeared in CIL VI 32098 and in earlier Italian repertories: a volume of the Rome archaeological bulletin that cites bibliography from 1869 transcribes *GADITANORVM* in one case and *GADITANorum* in the other, and notes that both seats could be seen. Orlandi republished them in 2004. What was new in 2010 was that people in Cádiz began to talk about them, not that they existed.
+## The discovery that had already been discovered
 
-## Can they be seen today?
+In June 2010, the *Diario de Cádiz* ran a headline saying that researchers from the University of Cádiz had found the two inscriptions in the Colosseum. Imagine the joy in the city. The next day the paper qualified it: professors Alicia Arévalo and Darío Bernal Casasola had gone to Rome to study inscriptions documented since 1939.
 
-The pieces survive: there are photographs from the German archive of the Landesarchäologie in Mainz, uploaded to Wikimedia, of seat inscriptions reused as *spolia* in the Colosseum, and they show that both 32098l and 32098m have reached the present. Digital guides such as Cosa Vedere a Roma and blogs such as Cosas de Córdoba show tiers where *Gaditanorum* can be read.
+And it was not even 1939. The stones were already in the *Corpus Inscriptionum Latinarum*, and a Rome archaeological bulletin citing bibliography from 1869 transcribes both and notes that they could be seen. Orlandi edited them again in 2004.
 
-What I have not found is the practical information. The official website of the Parco Archeologico del Colosseo gives opening times, tickets and general routes, but does not say at what point of the route, on what level of the seating or in what room these two blocks are displayed today. If you go, I cannot promise you will find them at first try, and if you see them, I would love to hear.
+What was new in 2010 was not the inscriptions. It was that in Cádiz we started talking about them.
 
-## What I take away
+## If you go to Rome, look at the steps
 
-The *Gaditanorum* inscriptions are authentic and solid. They are not a senatorial box or a find of the twenty-first century, but they show that the people of Cádiz had seats reserved in their name in the largest amphitheatre of the Roman Empire, and that those inscribed blocks have come down to us. Cádiz, as almost always, was already in the middle of the world.
+The blocks are still there. There are photographs from the archive of the Landesarchäologie in Mainz, uploaded to Wikimedia, that show both inscriptions; and guides such as Cosa Vedere a Roma or blogs such as Cosas de Córdoba show tiers where *Gaditanorum* can be read.
+
+What I have not managed to find is the practical detail. The official website of the Parco Archeologico del Colosseo explains opening times, tickets and routes, but does not say at what point of the route, on what level or in what room those two stones are today. So if you go, you will have to search patiently and look closely at the steps. And if you find them, tell me: I would love to know.
+
+## A reserved seat, with our name on it
+
+Back to the line we started with: do we people of Cádiz have a VIP seat in the Colosseum?
+
+VIP, strictly speaking, no: the senators sat further down. But centuries ago someone in Rome carved in marble that a stretch of seating belonged «to the people of Cádiz», and that stone has come down to us. For a city on the other side of the Mediterranean, that is not bad at all.
+
+Cádiz, as almost always, was already in the middle of the world.
 
 ## Sources
 
