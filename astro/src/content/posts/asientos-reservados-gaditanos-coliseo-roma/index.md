@@ -1,5 +1,5 @@
 ---
-title: "¿Tenían los gaditanos asientos reservados en el Coliseo de Roma?"
+title: "Los gaditanos tenemos asiento VIP en el coliseo romano"
 excerpt: "Se repite mucho que en el Coliseo hay grada reservada para los gaditanos. Es verdad, pero conviene afinar tres cosas: cómo se escribe, qué era de verdad y qué se puede ver hoy."
 date: "2026-12-07"
 category: "historia-y-cultura"

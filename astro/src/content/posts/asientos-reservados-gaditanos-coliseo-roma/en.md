@@ -1,5 +1,5 @@
 ---
-title: "Did the people of Cádiz have reserved seats in the Colosseum in Rome?"
+title: "We people of Cádiz have a VIP seat in the Roman Colosseum"
 excerpt: "It is often said that the Colosseum has seats reserved for the people of Cádiz. It is true, but three things need sharpening: how it is spelt, what it really was and what can be seen today."
 date: "2026-12-07"
 category: "historia-y-cultura"
