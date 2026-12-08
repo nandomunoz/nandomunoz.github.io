@@ -50,7 +50,7 @@ Ours, besides, was not only a trade in salted fish. One of Rome’s three theatr
 
 ## The discovery that had already been discovered
 
-In June 2010, the *Diario de Cádiz* ran a headline saying that researchers from the University of Cádiz had found the two inscriptions in the Colosseum. Imagine the joy in the city. Later the paper qualified it: professors Alicia Arévalo and Darío Bernal Casasola had gone to Rome to study inscriptions that were already known.
+In June 2010, the *Diario de Cádiz* ran a headline saying that [researchers from the University of Cádiz had found the two inscriptions in the Colosseum](https://www.diariodecadiz.es/ocio/Coliseo-gaditanos_0_381262290.html). Imagine the joy in the city. Later the paper qualified it: professors Alicia Arévalo and Darío Bernal Casasola had gone to Rome to study inscriptions that were already known.
 
 And known they were. The stones were already in the *Corpus Inscriptionum Latinarum*, and the 1880 *Bullettino della Commissione archeologica comunale di Roma* transcribes both and notes that «ambedue questi sedili sono osservabili» (both these seats can be seen). Orlandi edited them again in 2004.
 

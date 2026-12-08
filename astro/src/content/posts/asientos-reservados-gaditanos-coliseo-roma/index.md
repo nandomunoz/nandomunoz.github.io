@@ -50,7 +50,7 @@ Lo nuestro, además, no era solo vender salazones. Uno de los tres teatros de Ro
 
 ## El descubrimiento que ya estaba descubierto
 
-En junio de 2010, el *Diario de Cádiz* tituló que investigadores de la UCA habían hallado los dos epígrafes en el Coliseo. Imagínate la alegría en la ciudad. Después el periódico lo matizó: los profesores Alicia Arévalo y Darío Bernal Casasola habían ido a Roma a estudiar unas inscripciones que ya se conocían.
+En junio de 2010, el *Diario de Cádiz* tituló que [investigadores de la UCA habían hallado los dos epígrafes en el Coliseo](https://www.diariodecadiz.es/ocio/Coliseo-gaditanos_0_381262290.html). Imagínate la alegría en la ciudad. Después el periódico lo matizó: los profesores Alicia Arévalo y Darío Bernal Casasola habían ido a Roma a estudiar unas inscripciones que ya se conocían.
 
 Y tanto que se conocían. Las piedras ya estaban en el *Corpus Inscriptionum Latinarum*, y el *Bullettino della Commissione archeologica comunale di Roma* de 1880 transcribe las dos y deja anotado que «ambedue questi sedili sono osservabili». Orlandi volvió a editarlas en 2004.
 

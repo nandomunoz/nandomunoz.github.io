@@ -50,7 +50,7 @@ cover: {"src":"./cover.jpg","tone":"./cover.tone.webp","w":1600,"h":667,"alt":"�
 
 ## الاكتشاف الذي كان مكتشفًا من قبل
 
-في يونيو 2010 نشرت *Diario de Cádiz* عنوانًا يقول إن باحثين من جامعة قادس عثروا على النقشين في الكولوسيوم. تخيّل الفرحة في المدينة. وبعد ذلك صحّحت الصحيفة الخبر: الأستاذان أليسيا أريفالو (Alicia Arévalo) وداريو برنال كاساسولا (Darío Bernal Casasola) ذهبا إلى روما لدراسة نقوش كانت معروفة من قبل.
+في يونيو 2010 نشرت *Diario de Cádiz* عنوانًا يقول إن [باحثين من جامعة قادس عثروا على النقشين في الكولوسيوم](https://www.diariodecadiz.es/ocio/Coliseo-gaditanos_0_381262290.html). تخيّل الفرحة في المدينة. وبعد ذلك صحّحت الصحيفة الخبر: الأستاذان أليسيا أريفالو (Alicia Arévalo) وداريو برنال كاساسولا (Darío Bernal Casasola) ذهبا إلى روما لدراسة نقوش كانت معروفة من قبل.
 
 وكانت معروفة فعلًا. فالحجران كانا في *Corpus Inscriptionum Latinarum*، ونشرة *Bullettino della Commissione archeologica comunale di Roma* لعام 1880 تنقل النقشين وتذكر أن «ambedue questi sedili sono osservabili» (كلا المقعدين يمكن رؤيتهما). وأعادت أورلاندي نشرهما عام 2004.
 
