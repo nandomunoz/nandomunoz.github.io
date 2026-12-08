@@ -8,11 +8,26 @@ on:
   push:
     branches: [main]
     paths: ['astro/**', 'eastereggs/**', 'assets/**', '.github/workflows/astro-deploy.yml']
+  schedule:
+    - cron: '0 5 * * *'   # every day at 05:00 UTC: a post queued with a future `date` goes out on its day (see below)
   workflow_dispatch:
 permissions: { contents: read }
 concurrency: { group: pages, cancel-in-progress: false }
 jobs:
+  # Scheduled posts: they are merged with a future `date` and the build leaves them out until that day (src/lib/publish.js).
+  # The daily run only rebuilds the site when a post is dated today; a push or the Actions tab always builds.
+  due:
+    runs-on: ubuntu-latest
+    outputs: { build: '${{ steps.check.outputs.build }}' }
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with: { sparse-checkout: astro/src/content/posts }
+      - id: check
+        run: |
+          if [ "$GITHUB_EVENT_NAME" != schedule ] || grep -qE "^date: \"?$(date -u +%F)" astro/src/content/posts/*/index.md; then echo build=true >> "$GITHUB_OUTPUT"; else echo build=false >> "$GITHUB_OUTPUT"; fi
   build:
+    needs: due
+    if: needs.due.outputs.build == 'true'
     runs-on: ubuntu-latest
     defaults: { run: { working-directory: astro } }
     steps:
@@ -32,7 +47,8 @@ jobs:
       - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
         with: { path: astro/dist }
   deploy:
-    needs: build
+    needs: [due, build]
+    if: needs.due.outputs.build == 'true'
     runs-on: ubuntu-latest
     permissions: { pages: write, id-token: write }   # only the job that publishes gets them
     environment: { name: github-pages, url: '${{ steps.deployment.outputs.page_url }}' }
