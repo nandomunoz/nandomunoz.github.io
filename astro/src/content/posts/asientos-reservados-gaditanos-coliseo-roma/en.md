@@ -58,8 +58,9 @@ What was new in 2010 was not the inscriptions. It was that in Cádiz we started 
 
 ## If you go to Rome, look at the steps
 
-The blocks are still there. On Wikimedia Commons there is a [photo by Rabax63](https://commons.wikimedia.org/wiki/File:Kolosseum_Sitzplatzinschriften_(Spolien).jpg), taken in 2016 on the tiers by the east entrance, in which both inscriptions can be seen. It is the cover photo of this article: the two blocks from Cádiz are the ones in the top row.
-What I have not managed to find is an official indication. The website of the Parco Archeologico del Colosseo explains opening times, tickets and routes, but does not say at what point of the route, on what level or in what room those two stones are today. The closest thing is that 2016 photo, and I do not know whether they are still exactly the same. So if you go, you will have to search patiently and look closely at the steps. And if you find them, tell me: I would love to know.
+The blocks are still there. On Wikimedia Commons there is a [photo by Rabax63](https://commons.wikimedia.org/wiki/File:Kolosseum_Sitzplatzinschriften_(Spolien).jpg) from 2016, taken on the tiers by the east entrance, where both inscriptions can be seen. It is the one on the cover: the blocks from Cádiz are the ones in the top row.
+
+What I could not find is a sign, a map or an official note saying where they are. The website of the Parco Archeologico del Colosseo talks about opening times, tickets and routes, but not a word about which level or which corner those two stones sit in today. All I have is that photo, and I do not know whether they are still the same. So if you go, give yourself time and look at the steps one by one. And if you find them, write to me. I would love that.
 
 ## A reserved seat, with our name on it
 

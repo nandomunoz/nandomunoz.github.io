@@ -58,8 +58,9 @@ Lo nuevo en 2010 no fueron las inscripciones. Fue que en Cádiz empezáramos a h
 
 ## Si vas a Roma, mira los escalones
 
-Los bloques siguen ahí. En Wikimedia Commons hay una [foto de Rabax63](https://commons.wikimedia.org/wiki/File:Kolosseum_Sitzplatzinschriften_(Spolien).jpg), tomada en 2016 en las gradas junto a la entrada este, en la que se ven las dos inscripciones. Es la foto de portada de este artículo: los dos bloques gaditanos son los de la fila de arriba.
-Lo que no he conseguido encontrar es una indicación oficial. La web del Parco Archeologico del Colosseo explica horarios, entradas e itinerarios, pero no dice en qué punto del recorrido, en qué nivel ni en qué sala están hoy esas dos piedras. Lo más parecido es esa foto de 2016, y no sé si siguen exactamente igual. Así que, si vas, toca buscar con calma y mirar mucho los escalones. Y si las encuentras, cuéntamelo, que me hace ilusión saberlo.
+Los bloques siguen ahí. En Wikimedia Commons hay una [foto de Rabax63](https://commons.wikimedia.org/wiki/File:Kolosseum_Sitzplatzinschriften_(Spolien).jpg) de 2016, hecha en las gradas junto a la entrada este, donde se ven las dos inscripciones. Es la de la portada: los bloques gaditanos son los de la fila de arriba.
+
+Lo que no encontré es un cartel, un mapa o una nota oficial que diga dónde están. La web del Parco Archeologico del Colosseo habla de horarios, entradas y recorridos, pero ni una palabra de en qué nivel o en qué rincón descansan hoy esas dos piedras. Lo único que tengo es esa foto, y no sé si siguen igual. Así que, si vas, ve con tiempo y mira los escalones uno a uno. Y si las encuentras, escríbeme, que me haría mucha ilusión.
 
 ## Asiento reservado, con nombre y apellido
 
