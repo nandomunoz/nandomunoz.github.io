@@ -7,16 +7,24 @@
 // every target is a page of the built site (run `npm run build` first).
 import fs from 'node:fs';
 import path from 'node:path';
+import { isPublished } from '../src/lib/publish.js';
 
 const root = new URL('../', import.meta.url).pathname;
 const NEW = 'https://nandomunoz.com';
 const posts = [];
+const queued = new Set();                // targets of posts queued for a later day: in the lists, but not in dist/ yet
+const liveTags = new Set();
+const queuedTags = new Set();
 for (const dir of fs.readdirSync(path.join(root, 'src/content/posts'))) {
   const md = fs.readFileSync(path.join(root, 'src/content/posts', dir, 'index.md'), 'utf8');
   const original = md.match(/^original:\s*"?([^"\n]+)"?\s*$/m)?.[1];
   if (!original) throw new Error(`${dir}: no original address in the front matter`);
   posts.push({ slug: dir, from: new URL(original).pathname });
+  const tags = (md.match(/^tags:\s*\[(.*)\]\s*$/m)?.[1] ?? '').split(',').map((t) => t.trim().replace(/"/g, '')).filter(Boolean);
+  if (isPublished(md.match(/^date:\s*"?([\d-]+)/m)?.[1] ?? '1970-01-01')) tags.forEach((t) => liveTags.add(t));
+  else { queued.add(`${NEW}/blog/${dir}/`); tags.forEach((t) => queuedTags.add(t)); }
 }
+for (const t of queuedTags) if (!liveTags.has(t)) queued.add(`${NEW}/blog/etiqueta/${t}/`);
 
 const rows = posts.map((p) => [`soynando.com${p.from}`, `${NEW}/blog/${p.slug}/`]);
 // the pages of the old site that keep their address, and the feed
@@ -81,10 +89,11 @@ Put \`soynando.htaccess\` at the top of soynando.com's \`.htaccess\`, before Wor
 // every target must be a page of the built site
 const bad = [];
 for (const [, t] of rows) {
+  if (queued.has(t)) continue;
   const p = new URL(t).pathname;
   const file = path.join(root, 'dist', p.endsWith('/') ? p + 'index.html' : p);
   if (!fs.existsSync(file)) bad.push(t);
 }
 console.log(`✓ ${rows.length} redirects → redirects/`);
 if (bad.length) { console.error('✗ targets that do not exist in dist/:\n  ' + bad.join('\n  ')); process.exit(1); }
-console.log('✓ every target is a page of the built site');
+console.log(`✓ every target is a page of the built site${queued.size ? ` (${queued.size} left out: they belong to posts queued for a later day)` : ''}`);

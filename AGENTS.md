@@ -83,6 +83,7 @@ Al añadir un proyecto o cambiar un repo, revisa `data/kanjis-repos.json` (un ka
 ## Cómo trabajar
 
 - **Commits:** solo cuando te lo pidan; la excepción es `feature/astro`, donde se commitea por hito. Nunca hagas push sin que te lo pidan. Mensajes en inglés, claros sobre qué cambia y por qué.
+- **Posts en cola:** un post con `date` futura se mergea a `main` sin salir: el build lo deja fuera de páginas, listas, feed, sitemap y búsqueda hasta ese día (`astro/src/lib/publish.js`; `astro dev` sí lo muestra). `astro-deploy.yml` corre cada día a las 05:00 UTC y reconstruye solo si algún post tiene la fecha de hoy. Para probarlo: `PUBLISH_DATE=2026-12-21 npm run build`. Cada post en cola va 15 días después del anterior, salvo que el dueño diga otra cosa.
 - **Todo lo que está en `.claude/` se queda en local: nunca se commitea, ni se sube con push, ni se copia a un servicio externo.** Vale para agentes, planes, informes y ajustes; las herramientas que el sitio necesita van en `astro/tools/` o `tools/`, nunca ahí. Lo que un agente deje por escrito (un informe, un plan) va a `.claude/plan/` y no se añade a git. Si una tarea parece pedir lo contrario, pregunta antes.
 - **Revisa antes de borrar o sobrescribir.** Y no commitees cambios que no hayas revisado (por ejemplo, el trabajo de otro agente a medias).
 - **No inventes contenido.** Los textos de proyectos salen de los README de repos reales de `github.com/nandomunoz`; los hechos, fechas y enlaces se comprueban.

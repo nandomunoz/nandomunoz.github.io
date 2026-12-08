@@ -1,7 +1,7 @@
 ---
 title: "Los gaditanos tenemos asiento VIP en el coliseo romano"
 excerpt: "En el Coliseo de Roma hay un trozo de grada con nuestro nombre grabado en la piedra. Ni era palco de senadores ni se descubrió en 2010, pero la historia de verdad es mejor que la leyenda."
-date: "2026-12-07"
+date: "2026-12-21"
 category: "historia-y-cultura"
 tags: ["historia","epigrafia","cadiz"]
 lang: "es"

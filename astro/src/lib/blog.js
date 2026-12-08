@@ -3,6 +3,7 @@
 // their counts; related, previous and next; pages of five. Ported from the maqueta's shared/content.js (blog()).
 import { getCollection } from 'astro:content';
 import { readingStats } from './reading.js';
+import { isPublished } from './publish.js';
 
 export const PAGE_SIZE = 5;
 
@@ -23,7 +24,9 @@ export async function loadBlog(lang) {
     getCollection('categories'),
     getCollection('tags')
   ]);
+  // a post dated in the future is queued: out of the build (`astro dev` shows it, to read it before its day)
   const posts = entries
+    .filter((e) => import.meta.env.DEV || isPublished(e.data.date))
     .map((e) => {
       const { words, minutes } = readingStats(e.body ?? '');
       return { entry: e, slug: e.id.split('/')[0], data: e.data, date: e.data.date, year: e.data.date.getUTCFullYear(), words, minutes, category: e.data.category, tags: e.data.tags };

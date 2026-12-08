@@ -1,7 +1,7 @@
 ---
 title: "We people of Cádiz have a VIP seat in the Roman Colosseum"
 excerpt: "In the Colosseum in Rome there is a stretch of seating with our name carved in the stone. It was no senators’ box and it was not discovered in 2010, but the real story beats the legend."
-date: "2026-12-07"
+date: "2026-12-21"
 category: "historia-y-cultura"
 tags: ["historia","epigrafia","cadiz"]
 lang: "en"

@@ -10,7 +10,7 @@ interface Props { lang: Locale }
 const { lang } = Astro.props;
 const B = blogStrings(lang);
 const { posts, categories } = await loadBlog(lang);
-const list = Object.values(categories);
+const list = Object.values(categories).filter((k) => k.count); // an empty one (all its posts queued) has no page
 const name = (await getEntry('site', 'site'))!.data.name;
 ---
 <BlogLayout lang={lang} title={`${B.categories} · Blog · ${name}`} description={B.categoriesDeck} rest={blogRest.categories()}>
