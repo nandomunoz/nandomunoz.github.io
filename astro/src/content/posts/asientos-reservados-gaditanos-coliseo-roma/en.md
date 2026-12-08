@@ -30,7 +30,7 @@ With an «o», by the way. Some people write it wrongly («gaditanurum», «gadi
 
 Here comes the first bucket of cold water. The Colosseum was a social pyramid made of tiers. Right at the bottom, next to the arena, the *podium*, a platform next to the arena and the imperial boxes, for senators and magistrates. Above it, the *cavea*, by floors: first the Roman knights and the leading citizens; higher up, other groups; and at the very top, the plebs.
 
-Our two labels are not in the *podium*. They belong to the CIL VI 32098 series, which groups knights, guests, clients, tutors and *praetextati*, but not senators. A study in *Papers of the British School at Rome* places the people of Cádiz alongside the clients who came from colonies and municipalities under Rome’s jurisdiction.
+Our two labels are not in the *podium*. They belong to the CIL VI 32098 series, which groups knights, guests, clients, tutors and *praetextati*, but not senators. A study in [*Papers of the British School at Rome*](https://www.cambridge.org/core/journals/papers-of-the-british-school-at-rome/article/monumentality-of-gladiatorial-graffiti-in-the-flavian-amphitheatre-a-contextual-approach/F6610D0170E3CDA5A084E61CE117C8ED) places the people of Cádiz alongside the clients who came from colonies and municipalities under Rome’s jurisdiction.
 
 Front row, strictly speaking, it was not.
 
