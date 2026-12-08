@@ -30,21 +30,5 @@
       "name": "الأدب والفكر",
       "desc": "قراءات أدبية وفلسفية لـ popurrís كرنفال قادس."
     }
-  },
-  {
-    "id": "historia-y-cultura",
-    "kind": 4,
-    "es": {
-      "name": "Historia y cultura",
-      "desc": "Historia antigua, arqueología y cultura de Cádiz y de su gente."
-    },
-    "en": {
-      "name": "History and culture",
-      "desc": "Ancient history, archaeology and the culture of Cádiz and its people."
-    },
-    "ar": {
-      "name": "التاريخ والثقافة",
-      "desc": "التاريخ القديم وعلم الآثار وثقافة قادس وأهلها."
-    }
   }
 ]
