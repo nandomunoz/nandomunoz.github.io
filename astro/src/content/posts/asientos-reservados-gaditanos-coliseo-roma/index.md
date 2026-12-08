@@ -36,7 +36,7 @@ Nuestros dos rótulos no están en el *podium*. Pertenecen a la serie del CIL VI
 
 ¿Y en qué sector, exactamente? No se sabe. Muchos de estos bloques se desmontaron y se reutilizaron en otras obras (los arqueólogos los llaman *spolia*) o se recolocaron al restaurar las gradas. La piedra conserva el nombre, pero no el sitio.
 
-Ojo, que tampoco éramos los únicos. Se suele decir que es la única reserva conocida a nombre de una ciudad, y los profesores de la UCA lo repiten. Será cierto en lo que se conserva, pero eso no prueba que no hubiera más. Lo que sí hay en esos mismos peldaños son otras reservas colectivas, como los *Loca Abentiorum* o los *Loca Reburiorum*. Compartíamos escalones con otros grupos.
+Ojo, que tampoco éramos los únicos. Se suele decir que es la única reserva conocida a nombre de una ciudad, y los profesores de la UCA lo repiten. Será cierto en lo que se conserva, pero eso no prueba que no hubiera más. Lo que sí hay en esos mismos peldaños son otras reservas colectivas, como los *Loca Abentiorum* o los *Loca Reburiorum* (los lugares o territorios de los Abentii y de los Reburii, respectivamente). Compartíamos escalones con otros grupos.
 
 ## Entonces, ¿qué tiene de especial?
 

@@ -36,7 +36,7 @@ Our two labels are not in the *podium*. They belong to the CIL VI 32098 series, 
 
 And in which sector, exactly? Nobody knows. Many of these blocks were taken down and reused in other works (archaeologists call them *spolia*) or put back when the tiers were restored. The stone keeps the name, but not the place.
 
-Mind you, we were not the only ones either. It is usually said to be the only known reservation in the name of a city, and the professors of the University of Cádiz repeat it. That may be true of what survives, but it does not prove there were no others. What there certainly are, on those same steps, are other collective reservations, such as the *Loca Abentiorum* or the *Loca Reburiorum*. We shared the steps with other groups.
+Mind you, we were not the only ones either. It is usually said to be the only known reservation in the name of a city, and the professors of the University of Cádiz repeat it. That may be true of what survives, but it does not prove there were no others. What there certainly are, on those same steps, are other collective reservations, such as the *Loca Abentiorum* or the *Loca Reburiorum* (the places or territories of the Abentii and of the Reburii, respectively). We shared the steps with other groups.
 
 ## So what is special about it?
 
