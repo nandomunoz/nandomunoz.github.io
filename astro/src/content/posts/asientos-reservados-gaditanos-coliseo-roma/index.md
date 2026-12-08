@@ -60,7 +60,7 @@ Lo nuevo en 2010 no fueron las inscripciones. Fue que en Cádiz empezáramos a h
 
 Los bloques siguen ahí. En Wikimedia Commons hay una [foto de Rabax63](https://commons.wikimedia.org/wiki/File:Kolosseum_Sitzplatzinschriften_(Spolien).jpg) de 2016, hecha en las gradas junto a la entrada este, donde se ven las dos inscripciones. Es la de la portada: los bloques gaditanos son los de la fila de arriba.
 
-Lo que no encontré es un cartel, un mapa o una nota oficial que diga dónde están. La web del Parco Archeologico del Colosseo habla de horarios, entradas y recorridos, pero ni una palabra de en qué nivel o en qué rincón descansan hoy esas dos piedras. Lo único que tengo es esa foto, y no sé si siguen igual. Así que, si vas, ve con tiempo y mira los escalones uno a uno. Y si las encuentras, escríbeme, que me haría mucha ilusión.
+Lo que no encontré es un cartel, un mapa o una nota oficial que diga dónde están. La [web del Parco Archeologico del Colosseo](https://colosseo.it/es/) habla de horarios, entradas y recorridos, pero ni una palabra de en qué nivel o en qué rincón descansan hoy esas dos piedras. Lo único que tengo es esa foto, y no sé si siguen igual. Así que, si vas, ve con tiempo y mira los escalones uno a uno. Y si las encuentras, escríbeme, que me haría mucha ilusión.
 
 ## Asiento reservado, con nombre y apellido
 
