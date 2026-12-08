@@ -32,7 +32,7 @@ Aquí viene el primer jarro de agua fría. El Coliseo era una pirámide social h
 
 Nuestros dos rótulos no están en el *podium*. Pertenecen a la serie del CIL VI 32098, que reúne a caballeros, huéspedes, clientes, maestros y *praetextati*, pero no a senadores. Un estudio de [*Papers of the British School at Rome*](https://www.cambridge.org/core/journals/papers-of-the-british-school-at-rome/article/monumentality-of-gladiatorial-graffiti-in-the-flavian-amphitheatre-a-contextual-approach/F6610D0170E3CDA5A084E61CE117C8ED) coloca a los gaditanos junto a los clientes llegados de colonias y municipios bajo jurisdicción de Roma.
 
-Primera fila, lo que se dice primera fila, no era.
+<figure class="pull"><blockquote><p>Primera fila, lo que se dice primera fila, no era.</p></blockquote></figure>
 
 ¿Y en qué sector, exactamente? No se sabe. Muchos de estos bloques se desmontaron y se reutilizaron en otras obras (los arqueólogos los llaman *spolia*) o se recolocaron al restaurar las gradas. La piedra conserva el nombre, pero no el sitio.
 

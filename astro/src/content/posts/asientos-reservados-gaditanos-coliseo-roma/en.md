@@ -32,7 +32,7 @@ Here comes the first bucket of cold water. The Colosseum was a social pyramid ma
 
 Our two labels are not in the *podium*. They belong to the CIL VI 32098 series, which groups knights, guests, clients, tutors and *praetextati*, but not senators. A study in [*Papers of the British School at Rome*](https://www.cambridge.org/core/journals/papers-of-the-british-school-at-rome/article/monumentality-of-gladiatorial-graffiti-in-the-flavian-amphitheatre-a-contextual-approach/F6610D0170E3CDA5A084E61CE117C8ED) places the people of Cádiz alongside the clients who came from colonies and municipalities under Rome’s jurisdiction.
 
-Front row, strictly speaking, it was not.
+<figure class="pull"><blockquote><p>Front row, strictly speaking, it was not.</p></blockquote></figure>
 
 And in which sector, exactly? Nobody knows. Many of these blocks were taken down and reused in other works (archaeologists call them *spolia*) or put back when the tiers were restored. The stone keeps the name, but not the place.
 

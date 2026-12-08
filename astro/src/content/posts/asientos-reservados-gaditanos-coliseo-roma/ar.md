@@ -32,7 +32,7 @@ cover: {"src":"./cover.jpg","tone":"./cover.tone.webp","w":1600,"h":667,"alt":"�
 
 لافتتانا ليستا في *podium*. إنهما تنتميان إلى سلسلة CIL VI 32098، التي تجمع الفرسان والضيوف والأتباع والمعلّمين و*praetextati*، لا أعضاء مجلس الشيوخ. وتضع دراسة في [*Papers of the British School at Rome*](https://www.cambridge.org/core/journals/papers-of-the-british-school-at-rome/article/monumentality-of-gladiatorial-graffiti-in-the-flavian-amphitheatre-a-contextual-approach/F6610D0170E3CDA5A084E61CE117C8ED) أهل قادس إلى جانب الأتباع القادمين من المستعمرات والبلديات الخاضعة لسلطة روما.
 
-الصف الأول، بمعنى الكلمة، لم يكن.
+<figure class="pull"><blockquote><p>الصف الأول، بمعنى الكلمة، لم يكن.</p></blockquote></figure>
 
 وفي أي قطاع بالضبط؟ لا أحد يعرف. فكثير من هذه الكتل فُكّ وأُعيد استعماله في أعمال أخرى (ويسمّيها علماء الآثار *spolia*) أو أُعيد وضعه عند ترميم المدرّجات. الحجر يحفظ الاسم، لكنه لا يحفظ المكان.
 
