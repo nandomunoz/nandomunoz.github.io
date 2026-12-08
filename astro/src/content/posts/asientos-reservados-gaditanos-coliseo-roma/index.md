@@ -44,7 +44,7 @@ Pues que una ciudad del otro extremo del Mediterráneo tuviera su nombre tallado
 
 <figure class="pull"><blockquote><p>VIP no. Con nombre propio, sí.</p></blockquote></figure>
 
-Y no salió de la nada. Plinio y Marcial ya hablaban de los bailarines de Gades, y Estrabón de sus comerciantes y salazoneros. Con ese peso en Roma, un estudio publicado por Brill plantea una hipótesis (y es eso, una hipótesis, no un hecho): que en Roma hubiera una *statio*, una especie de sede o casa común, para los hispanos, quizá solo para los gaditanos o para los béticos.
+Y no salió de la nada. [Plinio y Marcial ya hablaban de los bailarines de Gades](https://www.cultura.gob.es/mnromano/dam/jcr:8a60e504-c92b-48f9-8447-8c008e873d26/06-gae-l-le-ve-der-bernard.pdf), y Estrabón de sus comerciantes y salazoneros. Con ese peso en Roma, un estudio publicado por Brill plantea una hipótesis (y es eso, una hipótesis, no un hecho): que en Roma hubiera una *statio*, una especie de sede o casa común, para los hispanos, quizá solo para los gaditanos o para los béticos.
 
 Lo nuestro, además, no era solo vender salazones. Uno de los tres teatros de Roma, el *Theatrum Balbi*, lo levantó un gaditano, Lucio Cornelio Balbo el Menor, el mismo que impulsó el teatro romano de su ciudad, como recordaban los profesores de la Universidad de Cádiz. A mi juicio, eso explica mejor que nada por qué en Roma había sitio para nosotros: llevábamos tiempo haciéndonos notar.
 

@@ -44,7 +44,7 @@ That a city at the other end of the Mediterranean had its name carved into the l
 
 <figure class="pull"><blockquote><p>Not VIP. But with our own name on it.</p></blockquote></figure>
 
-And it did not come out of nowhere. Pliny and Martial already wrote about the dancers of Gades, and Strabo about its merchants and salt-fish makers. With that weight in Rome, a study published by Brill puts forward a hypothesis (and that is what it is, a hypothesis, not a fact): that there was a *statio* in Rome, a kind of seat or common house, for the people of Hispania, perhaps only for those of Cádiz or of Baetica.
+And it did not come out of nowhere. [Pliny and Martial already wrote about the dancers of Gades](https://www.cultura.gob.es/mnromano/dam/jcr:8a60e504-c92b-48f9-8447-8c008e873d26/06-gae-l-le-ve-der-bernard.pdf), and Strabo about its merchants and salt-fish makers. With that weight in Rome, a study published by Brill puts forward a hypothesis (and that is what it is, a hypothesis, not a fact): that there was a *statio* in Rome, a kind of seat or common house, for the people of Hispania, perhaps only for those of Cádiz or of Baetica.
 
 Ours, besides, was not only a trade in salted fish. One of Rome’s three theatres, the *Theatrum Balbi*, was built by a man from Cádiz, Lucius Cornelius Balbus the Younger, the same man who promoted the Roman theatre of his home city, as the professors of the University of Cádiz recalled. To my mind, that explains better than anything why there was room for us in Rome: we had been making ourselves noticed for a long time.
 
