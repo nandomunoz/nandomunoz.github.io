@@ -43,9 +43,7 @@
     "name": "IKAY",
     "year": 2020,
     "tech": [
-      "JavaScript",
-      "CSS",
-      "HTML",
+      "Vanilla JS",
       "LUZ"
     ],
     "demo": "https://nandomunoz.github.io/ikay-vanilla/",
@@ -79,37 +77,38 @@
     }
   },
   {
-    "id": "chrome-local-ai",
-    "name": "Chrome Local AI",
-    "year": 2025,
+    "id": "on-device-ai",
+    "name": "On-Device AI",
+    "year": 2026,
     "tech": [
-      "TypeScript",
-      "Astro",
+      "Vanilla JS",
+      "Web Components",
+      "PWA",
       "Chrome AI",
       "LUZ"
     ],
-    "demo": "https://nandomunoz.github.io/apiChrome/",
-    "repo": "https://github.com/nandomunoz/apiChrome",
+    "demo": "https://nandomunoz.com/on-device-ai/",
+    "repo": "https://github.com/nandomunoz/on-device-ai",
     "ornament": "asterism",
     "es": {
-      "kicker": "IA en el navegador",
+      "kicker": "IA local",
       "body": [
-        "Demos de las APIs de IA que Chrome trae integradas con Gemini Nano. Todo se ejecuta en tu dispositivo: no hay servidor y, una vez descargado el modelo, tampoco hace falta conexión.",
-        "Son quince demos sobre siete APIs: un playground con respuesta en streaming, un chat con varias sesiones que se pueden bifurcar, salida en JSON que sigue un esquema, recetas para clasificar, extraer o moderar textos, preguntas sobre una imagen, un buscador de sinónimos con matices, un corrector que marca el tipo de error y una caja de herramientas para resumir, traducir y reescribir un mismo texto.",
-        "La portada comprueba si tu navegador es compatible, enseña el estado de cada API, deja descargar los modelos con un botón y trae preguntas frecuentes. Cada demo empieza con una guía paso a paso.",
-        "Todas pasan por un motor propio, ai-engine-local, que si falta una API experimental recurre a la Prompt API y lo indica en el resultado. El sitio es bilingüe y está hecho con Astro, TypeScript y LUZ, con tests del motor y de los textos."
+        "Ocho herramientas de IA que funcionan dentro del navegador: preguntar, resumir, escribir, mejorar un texto, traducir, detectar el idioma, tapar datos personales antes de pegarlos en otra IA y describir una foto. Ningún texto sale de tu ordenador.",
+        "Usan la IA que Chrome y Edge de escritorio ya llevan dentro, con las APIs LanguageModel, Summarizer, Writer o Translator. Si el navegador no la tiene, hablan con un programa de IA en tu equipo, como Ollama, LM Studio o llama.cpp. La portada comprueba qué herramientas puedes usar y marca cada una como lista, pendiente de descargar o no incluida, con un enlace a cómo activarla.",
+        "Está pensada para quien no sabe qué es un modelo ni una API: los errores dicen qué hacer en lugar de mostrar el nombre de una excepción, y lo técnico va plegado. Es más lenta que una IA en la nube, y lo dice tal cual: es el precio de que tus textos no viajen a ningún servidor.",
+        "Es HTML, CSS y JavaScript estándar, sin dependencias que instalar ni paso de build: la cabecera, el pie, el selector de idioma y los botones de apariencia e instalar son web components, y el diseño sigue las reglas de LUZ. El historial se guarda en el propio dispositivo, funciona sin conexión una vez descargado el modelo, se instala como app y la interfaz está en inglés, español y árabe."
       ],
-      "quote": "Inteligencia artificial que no sale de tu ordenador."
+      "quote": "Algo lenta, de momento, pero segura."
     },
     "en": {
-      "kicker": "AI in the browser",
+      "kicker": "Local AI",
       "body": [
-        "Demos of the AI APIs built into Chrome with Gemini Nano. Everything runs on your device: there is no server and, once the model is downloaded, no connection is needed either.",
-        "There are fifteen demos on seven APIs: a playground with streamed answers, a chat with several sessions you can branch, JSON output that follows a schema, recipes to classify, extract or moderate text, questions about an image, a synonym finder that explains the nuances, a proofreader that marks the type of each error and a toolkit to summarise, translate and rewrite the same text.",
-        "The home page checks whether your browser is compatible, shows the state of each API, lets you download the models with a button and answers common questions. Every demo starts with a step-by-step guide.",
-        "They all go through an engine of its own, ai-engine-local, which falls back to the Prompt API when an experimental API is missing and says so in the result. The site is bilingual and built with Astro, TypeScript and LUZ, with tests for the engine and the texts."
+        "Eight AI tools that work inside the browser: ask, summarise, write, improve a text, translate, detect the language, mask personal data before pasting it into another AI and describe a photo. No text ever leaves your computer.",
+        "They use the AI that desktop Chrome and Edge already carry, through the LanguageModel, Summarizer, Writer and Translator APIs. If the browser lacks it, they talk to an AI program on your own machine, such as Ollama, LM Studio or llama.cpp. The home page checks which tools you can use and marks each one as ready, waiting for its download or not included, with a link on how to turn it on.",
+        "It is meant for someone who does not know what a model or an API is: errors say what to do instead of naming an exception, and the technical detail is folded away. It is slower than a cloud AI, and says so plainly: that is the price of your texts not travelling to any server.",
+        "It is standard HTML, CSS and JavaScript, with nothing to install and no build step: the header, the footer, the language switch and the appearance and install buttons are web components, and the design follows LUZ's rules. The history stays on the device, it works offline once the model is downloaded, it installs as an app, and the interface is in English, Spanish and Arabic."
       ],
-      "quote": "Artificial intelligence that never leaves your computer."
+      "quote": "A bit slow, for now, but safe."
     }
   },
   {
@@ -227,8 +226,7 @@
     "name": "MockData",
     "year": 2026,
     "tech": [
-      "JavaScript",
-      "HTML",
+      "Vanilla JS",
       "Web Components",
       "Node.js",
       "LUZ"
@@ -261,8 +259,7 @@
     "name": "Ares API",
     "year": 2026,
     "tech": [
-      "JavaScript",
-      "HTML",
+      "Vanilla JS",
       "CSS",
       "JSON"
     ],
@@ -293,9 +290,8 @@
     "name": "Toolbar AEM",
     "year": 2025,
     "tech": [
-      "JavaScript",
+      "Vanilla JS",
       "CSS",
-      "HTML",
       "Chrome Extension"
     ],
     "demo": null,
@@ -383,10 +379,9 @@
     "name": "String Transformer",
     "year": 2023,
     "tech": [
-      "JavaScript",
-      "HTML",
-      "CSS",
-      "PWA"
+      "Vanilla JS",
+      "PWA",
+      "LUZ"
     ],
     "demo": "https://nandomunoz.github.io/string-transformer/",
     "repo": "https://github.com/nandomunoz/string-transformer",
@@ -412,8 +407,7 @@
     "name": "Gestor de comparsas",
     "year": 2026,
     "tech": [
-      "HTML",
-      "JavaScript",
+      "Vanilla JS",
       "Chrome AI"
     ],
     "demo": "https://nandomunoz.github.io/coac-analisis/",
@@ -440,7 +434,7 @@
     "name": "illo-loader",
     "year": 2025,
     "tech": [
-      "JavaScript",
+      "Vanilla JS",
       "Web Components"
     ],
     "demo": null,
@@ -467,7 +461,7 @@
     "name": "js-subtype",
     "year": 2024,
     "tech": [
-      "JavaScript",
+      "Vanilla JS",
       "Node.js"
     ],
     "demo": null,
@@ -494,9 +488,7 @@
     "name": "kong.sole",
     "year": 2019,
     "tech": [
-      "JavaScript",
-      "HTML",
-      "CSS",
+      "Vanilla JS",
       "LUZ"
     ],
     "demo": "https://nandomunoz.github.io/kong.sole/",

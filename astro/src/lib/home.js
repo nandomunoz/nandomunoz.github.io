@@ -3,7 +3,7 @@
 // ships them in `data-dots` and the browser only draws. Ported from the maqueta's main.js.
 
 /** The six projects of the home, in this order; the rest live on /proyectos/. */
-export const FEATURED = ['luz', 'quien-canta-hoy', 'streetcai', 'cole', 'ikay', 'toolbar-aem'];
+export const FEATURED = ['luz', 'on-device-ai', 'quien-canta-hoy', 'streetcai', 'cole', 'ikay', 'toolbar-aem', 'string-transformer'];
 /** Denser the newer. */
 export const DENSITY = { 2023: 0.36, 2024: 0.52, 2025: 0.68, 2026: 0.86 };
 export const densityOf = (/** @type {number} */ y) => DENSITY[y] ?? 0.6;

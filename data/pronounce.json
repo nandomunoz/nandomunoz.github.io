@@ -106,7 +106,17 @@
     "1.º": "primero",
     "MockData": "Mocdeita",
     "AGPL": "a ge pe ele",
-    "web components": "ueb components"
+    "web components": "ueb components",
+    "LanguageModel": "Lánguich Módel",
+    "Summarizer": "Sámaraiser",
+    "Writer": "Ráiter",
+    "Translator": "Transléitor",
+    "Ollama": "Olama",
+    "llama.cpp": "llama punto ce pe pe",
+    "build": "bild",
+    "app": "ap",
+    "LM Studio": "ele eme Estudio",
+    "Vanilla JS": "Vanila yei es"
   },
   "en": {
     "Fernando Muñoz": "Fernando Moonyoth",
