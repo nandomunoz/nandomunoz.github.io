@@ -72,9 +72,7 @@
     "name": "IKAY",
     "year": 2020,
     "tech": [
-      "JavaScript",
-      "CSS",
-      "HTML",
+      "Vanilla JS",
       "LUZ"
     ],
     "demo": "https://nandomunoz.github.io/ikay-vanilla/",
@@ -131,9 +129,68 @@
     }
   },
   {
-    "id": "chrome-local-ai",
+    "id": "on-device-ai",
     "order": 3,
     "hidden": false,
+    "featured": true,
+    "name": "On-Device AI",
+    "year": 2026,
+    "tech": [
+      "Vanilla JS",
+      "Web Components",
+      "PWA",
+      "Chrome AI",
+      "LUZ"
+    ],
+    "demo": "https://nandomunoz.com/on-device-ai/",
+    "repo": "https://github.com/nandomunoz/on-device-ai",
+    "kanji": {
+      "char": "守",
+      "meaning": {
+        "es": "proteger",
+        "en": "to protect",
+        "ar": "حماية"
+      }
+    },
+    "shot": {
+      "src": "../assets/projects/on-device-ai.jpg",
+      "tone": "../assets/projects/on-device-ai.tone.webp"
+    },
+    "es": {
+      "kicker": "IA local",
+      "body": [
+        "Ocho herramientas de IA que funcionan dentro del navegador: preguntar, resumir, escribir, mejorar un texto, traducir, detectar el idioma, tapar datos personales antes de pegarlos en otra IA y describir una foto. Ningún texto sale de tu ordenador.",
+        "Usan la IA que Chrome y Edge de escritorio ya llevan dentro, con las APIs LanguageModel, Summarizer, Writer o Translator. Si el navegador no la tiene, hablan con un programa de IA en tu equipo, como Ollama, LM Studio o llama.cpp. La portada comprueba qué herramientas puedes usar y marca cada una como lista, pendiente de descargar o no incluida, con un enlace a cómo activarla.",
+        "Está pensada para quien no sabe qué es un modelo ni una API: los errores dicen qué hacer en lugar de mostrar el nombre de una excepción, y lo técnico va plegado. Es más lenta que una IA en la nube, y lo dice tal cual: es el precio de que tus textos no viajen a ningún servidor.",
+        "Es HTML, CSS y JavaScript estándar, sin dependencias que instalar ni paso de build: la cabecera, el pie, el selector de idioma y los botones de apariencia e instalar son web components, y el diseño sigue las reglas de LUZ. El historial se guarda en el propio dispositivo, funciona sin conexión una vez descargado el modelo, se instala como app y la interfaz está en inglés, español y árabe."
+      ],
+      "quote": "Algo lenta, de momento, pero segura."
+    },
+    "en": {
+      "kicker": "Local AI",
+      "body": [
+        "Eight AI tools that work inside the browser: ask, summarise, write, improve a text, translate, detect the language, mask personal data before pasting it into another AI and describe a photo. No text ever leaves your computer.",
+        "They use the AI that desktop Chrome and Edge already carry, through the LanguageModel, Summarizer, Writer and Translator APIs. If the browser lacks it, they talk to an AI program on your own machine, such as Ollama, LM Studio or llama.cpp. The home page checks which tools you can use and marks each one as ready, waiting for its download or not included, with a link on how to turn it on.",
+        "It is meant for someone who does not know what a model or an API is: errors say what to do instead of naming an exception, and the technical detail is folded away. It is slower than a cloud AI, and says so plainly: that is the price of your texts not travelling to any server.",
+        "It is standard HTML, CSS and JavaScript, with nothing to install and no build step: the header, the footer, the language switch and the appearance and install buttons are web components, and the design follows LUZ's rules. The history stays on the device, it works offline once the model is downloaded, it installs as an app, and the interface is in English, Spanish and Arabic."
+      ],
+      "quote": "A bit slow, for now, but safe."
+    },
+    "ar": {
+      "kicker": "ذكاء اصطناعي محلي",
+      "body": [
+        "ثماني أدوات ذكاء اصطناعي تعمل داخل المتصفح: السؤال، والتلخيص، والكتابة، وتحسين النص، والترجمة، واكتشاف اللغة، وإخفاء البيانات الشخصية قبل لصقها في ذكاء اصطناعي آخر، ووصف صورة. لا يغادر أي نص حاسوبك.",
+        "تستخدم الذكاء الاصطناعي المدمج في Chrome و Edge على سطح المكتب، عبر واجهات LanguageModel و Summarizer و Writer و Translator. وإن لم يكن في المتصفح، تتحدث إلى برنامج ذكاء اصطناعي على جهازك مثل Ollama أو LM Studio أو llama.cpp. وتفحص الصفحة الرئيسية الأدوات التي يمكنك استخدامها وتضع على كل منها علامة: جاهزة، أو بانتظار التنزيل، أو غير متوفرة، مع رابط يشرح كيفية تفعيلها.",
+        "صُممت لمن لا يعرف ما النموذج ولا ما الواجهة البرمجية: تقول رسائل الخطأ ما يجب فعله بدل أن تعرض اسم استثناء، والتفاصيل التقنية مطوية. وهي أبطأ من ذكاء اصطناعي سحابي، وتقول ذلك صراحة: هذا ثمن ألا تسافر نصوصك إلى أي خادم.",
+        "هي HTML و CSS و JavaScript قياسية، بلا شيء يُثبَّت ولا خطوة بناء: الترويسة والتذييل ومحدّد اللغة وزرّا المظهر والتثبيت مكوّنات ويب، والتصميم يتبع قواعد LUZ. يبقى السجل على الجهاز، وتعمل دون اتصال بعد تنزيل النموذج، وتُثبَّت كتطبيق، وواجهتها بالإنجليزية والإسبانية والعربية."
+      ],
+      "quote": "بطيئة بعض الشيء، حتى الآن، لكنها آمنة."
+    }
+  },
+  {
+    "id": "chrome-local-ai",
+    "order": null,
+    "hidden": true,
     "featured": false,
     "name": "Chrome Local AI",
     "year": 2025,
@@ -382,8 +439,7 @@
     "name": "MockData",
     "year": 2026,
     "tech": [
-      "JavaScript",
-      "HTML",
+      "Vanilla JS",
       "Web Components",
       "Node.js",
       "LUZ"
@@ -441,8 +497,7 @@
     "name": "Ares API",
     "year": 2026,
     "tech": [
-      "JavaScript",
-      "HTML",
+      "Vanilla JS",
       "CSS",
       "JSON"
     ],
@@ -495,9 +550,8 @@
     "name": "Toolbar AEM",
     "year": 2025,
     "tech": [
-      "JavaScript",
+      "Vanilla JS",
       "CSS",
-      "HTML",
       "Chrome Extension"
     ],
     "demo": null,
@@ -647,14 +701,13 @@
     "id": "string-transformer",
     "order": 12,
     "hidden": false,
-    "featured": false,
+    "featured": true,
     "name": "String Transformer",
     "year": 2023,
     "tech": [
-      "JavaScript",
-      "HTML",
-      "CSS",
-      "PWA"
+      "Vanilla JS",
+      "PWA",
+      "LUZ"
     ],
     "demo": "https://nandomunoz.github.io/string-transformer/",
     "repo": "https://github.com/nandomunoz/string-transformer",
@@ -702,8 +755,7 @@
     "name": "Gestor de comparsas",
     "year": 2026,
     "tech": [
-      "HTML",
-      "JavaScript",
+      "Vanilla JS",
       "Chrome AI"
     ],
     "demo": "https://nandomunoz.github.io/coac-analisis/",
@@ -743,7 +795,7 @@
     "name": "illo-loader",
     "year": 2025,
     "tech": [
-      "JavaScript",
+      "Vanilla JS",
       "Web Components"
     ],
     "demo": null,
@@ -783,7 +835,7 @@
     "name": "js-subtype",
     "year": 2024,
     "tech": [
-      "JavaScript",
+      "Vanilla JS",
       "Node.js"
     ],
     "demo": null,
@@ -832,9 +884,7 @@
     "name": "kong.sole",
     "year": 2019,
     "tech": [
-      "JavaScript",
-      "HTML",
-      "CSS",
+      "Vanilla JS",
       "LUZ"
     ],
     "demo": "https://nandomunoz.github.io/kong.sole/",

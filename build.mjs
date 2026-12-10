@@ -217,7 +217,7 @@ const LOOK = {
   bio:                 { color: 'sand',    cover: 'r284' },
   luz:                 { color: 'apricot', cover: 'orion' },
   ikay:                { color: 'steel',   cover: 'psichic' },
-  'chrome-local-ai':   { color: 'teal',    cover: 'mixtape' },
+  'on-device-ai':      { color: 'teal',    cover: 'mixtape' },
   'quien-canta-hoy':   { color: 'red',     cover: 'shake' },
   'ares-api':          { color: 'orange',  cover: 'tracklist' },
   'toolbar-aem':       { color: 'blue',    cover: 'radical' },
@@ -516,7 +516,7 @@ ${colophon(t, u, { href: `../../vhs/${lang}/`, code: u.vhsCode, label: u.vhsVers
 
 // Spine colours, after the tapes in the photo (black, red, cream, yellow…).
 const SPINE = {
-  bio: 'c', luz: 'a', ikay: 'f', 'chrome-local-ai': 'e', 'quien-canta-hoy': 'b',
+  bio: 'c', luz: 'a', ikay: 'f', 'on-device-ai': 'e', 'quien-canta-hoy': 'b',
   'ares-api': 'g', 'toolbar-aem': 'd', accesibilidad: 'a', 'libros-del-mundo': 'h',
   'string-transformer': 'c', 'coac-analisis': 'b', 'illo-loader': 'e', 'js-subtype': 'f', 'kong-sole': 'g', 'react-para-torpes': 'h',
   github: 'a', x: 'f', blog: 'd', linkedin: 'e'
@@ -524,7 +524,7 @@ const SPINE = {
 // The lettering of each spine, as varied as on a real shelf: condensed sans,
 // serif capitals, script, wide sans, monospaced.
 const TYPE = {
-  luz: 'serif', ikay: 'wide', 'chrome-local-ai': 'cond', 'quien-canta-hoy': 'script',
+  luz: 'serif', ikay: 'wide', 'on-device-ai': 'cond', 'quien-canta-hoy': 'script',
   'ares-api': 'serif', 'toolbar-aem': 'mono', accesibilidad: 'wide', 'libros-del-mundo': 'script',
   'string-transformer': 'cond', 'coac-analisis': 'serif', 'illo-loader': 'script', 'js-subtype': 'mono', 'kong-sole': 'mono', 'react-para-torpes': 'serif',
   github: 'mono', x: 'wide', blog: 'script', linkedin: 'cond'
@@ -723,7 +723,7 @@ ${colophon(t, u, { href: `../../digital/${lang}/`, code: u.digitalCode, label: u
 // (its spine on the shelf and the band of its label), lettering.
 const CAS = {
   bio: ['cream', 'red', 'cond'], luz: ['smoke', 'yellow', 'cond'], ikay: ['white', 'sky', 'wide'],
-  'chrome-local-ai': ['smoke', 'black', 'mono'], 'quien-canta-hoy': ['black', 'pink', 'script'],
+  'on-device-ai': ['smoke', 'black', 'mono'], 'quien-canta-hoy': ['black', 'pink', 'script'],
   'ares-api': ['cream', 'orange', 'serif'], 'toolbar-aem': ['black', 'cream', 'cond'],
   accesibilidad: ['white', 'mint', 'wide'], 'libros-del-mundo': ['smoke', 'tan', 'script'],
   'string-transformer': ['black', 'white', 'mono'], 'coac-analisis': ['cream', 'red', 'cond'],

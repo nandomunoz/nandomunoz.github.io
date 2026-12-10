@@ -1,7 +1,7 @@
 {
   "source": "gh repo list nandomunoz (nombre, descripción, lenguaje y topics; no se ha leído el código)",
   "note": "inferred: true = el repo no tiene descripción y el kanji se ha elegido por el nombre y el lenguaje",
-  "count": 62,
+  "count": 63,
   "repos": [
     {
       "repo": "nandomunoz.github.io",
@@ -48,6 +48,31 @@
         "text": "光明",
         "romaji": "kōmyō",
         "meaning": "claridad, esperanza"
+      }
+    },
+    {
+      "repo": "on-device-ai",
+      "url": "https://github.com/nandomunoz/on-device-ai",
+      "fork": false,
+      "archived": false,
+      "inferred": false,
+      "kanji": {
+        "char": "守",
+        "on": [
+          "shu",
+          "su"
+        ],
+        "kun": [
+          "mamo(ru)"
+        ],
+        "meaning": "proteger",
+        "meaning_en": "to protect",
+        "reason": "«Ningún texto sale de tu ordenador»: la IA trabaja en tu equipo y guarda lo que escribes"
+      },
+      "alternative": {
+        "text": "守秘",
+        "romaji": "shuhi",
+        "meaning": "guardar un secreto"
       }
     },
     {
