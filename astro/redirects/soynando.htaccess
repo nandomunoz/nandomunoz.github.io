@@ -8,6 +8,7 @@ RewriteRule ^carnaval-analisis-del-popurri-de-los-sumisos/?$ https://nandomunoz.
 RewriteRule ^carnaval-de-cadiz-analisis-del-popuri-de-los-renacidos/?$ https://nandomunoz.com/blog/carnaval-de-cadiz-analisis-del-popuri-de-los-renacidos/ [R=301,L]
 RewriteRule ^blog/como-crear-skills/?$ https://nandomunoz.com/blog/como-crear-skills/ [R=301,L]
 RewriteRule ^como-detectar-el-soporte-de-las-pseudo-classes-css-con-vanilla-javascript-en-tu-navegador/?$ https://nandomunoz.com/blog/como-detectar-el-soporte-de-las-pseudo-classes-css-con-vanilla-javascript-en-tu-navegador/ [R=301,L]
+RewriteRule ^blog/ia-europa-espana-2026/?$ https://nandomunoz.com/blog/ia-europa-espana-2026/ [R=301,L]
 RewriteRule ^introduccion-a-la-ia-2/?$ https://nandomunoz.com/blog/introduccion-a-la-ia/ [R=301,L]
 RewriteRule ^blog/la-ia-ha-roto-el-cifrado-de-internet/?$ https://nandomunoz.com/blog/la-ia-ha-roto-el-cifrado-de-internet/ [R=301,L]
 RewriteRule ^margaret-hamilton/?$ https://nandomunoz.com/blog/margaret-hamilton/ [R=301,L]
