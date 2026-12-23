@@ -127,3 +127,11 @@ cover: {"src":"./cover.jpg","tone":"./cover.tone.webp","w":1600,"h":667,"alt":"�
 - [NCSC، جدول الانتقال ما بعد الكمّي](https://www.ncsc.gov.uk/guidance/pqc-migration-timelines): المواعيد التي توصي بها المملكة المتحدة (بالإنجليزية).
 
 *روجع في 6 ديسمبر 2026. إنها قصة لا تزال تتطور: قد تتغير التفاصيل.*
+
+## تحديث (23 ديسمبر 2026)
+
+أضيف فيديوهين بالإسبانية حول الموضوع: أحدهما من midudev والآخر من Pelado Nerd.
+
+<figure class="video"><yt-facade video="GXpm9qKXmRs" title="Una IA encontró un error en la criptografía del futuro"><a href="https://www.youtube.com/watch?v=GXpm9qKXmRs" rel="noopener"><span class="video__title">Una IA encontró un error en la criptografía del futuro</span><span class="video__go">شاهد على YouTube ↗</span></a></yt-facade></figure>
+
+<figure class="video"><yt-facade video="Py19izduL9c" title="Todo lo que tenés que saber sobre el crackeo a RSA está en este video"><a href="https://www.youtube.com/watch?v=Py19izduL9c" rel="noopener"><span class="video__title">Todo lo que tenés que saber sobre el crackeo a RSA está en este video</span><span class="video__go">شاهد على YouTube ↗</span></a></yt-facade></figure>
