@@ -127,3 +127,11 @@ En inglés (y una en francés):
 - [NCSC, calendario de migración post-cuántica](https://www.ncsc.gov.uk/guidance/pqc-migration-timelines): los plazos que recomienda el Reino Unido (en inglés).
 
 *Revisado el 6 de diciembre de 2026. Es una historia en marcha: los detalles pueden cambiar.*
+
+## Actualización (23 de diciembre de 2026)
+
+Añado dos vídeos sobre este tema, uno de midudev y otro de Pelado Nerd.
+
+<figure class="video"><yt-facade video="GXpm9qKXmRs" title="Una IA encontró un error en la criptografía del futuro"><a href="https://www.youtube.com/watch?v=GXpm9qKXmRs" rel="noopener"><span class="video__title">Una IA encontró un error en la criptografía del futuro</span><span class="video__go">Ver en YouTube ↗</span></a></yt-facade></figure>
+
+<figure class="video"><yt-facade video="Py19izduL9c" title="Todo lo que tenés que saber sobre el crackeo a RSA está en este video"><a href="https://www.youtube.com/watch?v=Py19izduL9c" rel="noopener"><span class="video__title">Todo lo que tenés que saber sobre el crackeo a RSA está en este video</span><span class="video__go">Ver en YouTube ↗</span></a></yt-facade></figure>

@@ -123,3 +123,11 @@ In English (and two in French):
 - [NCSC, post-quantum migration timelines](https://www.ncsc.gov.uk/guidance/pqc-migration-timelines): the deadlines the United Kingdom recommends.
 
 *Reviewed on 6 December 2026. This is a developing story: details may change.*
+
+## Update (23 December 2026)
+
+Two videos on the subject, in Spanish: one by midudev and one by Pelado Nerd.
+
+<figure class="video"><yt-facade video="GXpm9qKXmRs" title="Una IA encontró un error en la criptografía del futuro"><a href="https://www.youtube.com/watch?v=GXpm9qKXmRs" rel="noopener"><span class="video__title">Una IA encontró un error en la criptografía del futuro</span><span class="video__go">Watch on YouTube ↗</span></a></yt-facade></figure>
+
+<figure class="video"><yt-facade video="Py19izduL9c" title="Todo lo que tenés que saber sobre el crackeo a RSA está en este video"><a href="https://www.youtube.com/watch?v=Py19izduL9c" rel="noopener"><span class="video__title">Todo lo que tenés que saber sobre el crackeo a RSA está en este video</span><span class="video__go">Watch on YouTube ↗</span></a></yt-facade></figure>
