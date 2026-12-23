@@ -1,7 +1,7 @@
 ---
 title: "AI in Europe: lots of talent, little capital and a law up in the air"
 excerpt: "Europe compensates with public supercomputing and regulation for what it lacks in capital. Where Spain stands and what ALIA is, the family of public, open AI models adapted to Spanish and the co-official languages."
-date: "2027-01-05"
+date: "2027-01-20"
 category: "codigo-y-gestion"
 tags: ["inteligencia-artificial"]
 lang: "en"
@@ -22,6 +22,7 @@ Europe suffers structural disadvantages:
 
 - **Expensive energy.** The [Draghi report](https://commission.europa.eu/document/download/97e481fd-2dc3-412d-be4c-f152a8232961_en?filename=The%20future%20of%20European%20competitiveness%20_%20A%20competitiveness%20strategy%20for%20Europe.pdf) found in 2024 that European industry paid two to three times as much for electricity as industry in the United States.
 - **Few data centres.** The United States has 5,427, more than ten times any other country; the EU has about [10 GW of installed capacity](https://eepublicdownloads.blob.core.windows.net/public-cdn-container/clean-documents/Reports/2026/FINAL_ENTSO-E_Data_Centres_260430.pdf).
+- **Someone else's cloud.** Much of Europe's AI is trained and run on other people's clouds: Amazon, Microsoft and Google add up to 70% of the European market, while European providers stay at around 15%, according to [Synergy Research](https://www.srgresearch.com/articles/european-cloud-providers-local-market-share-now-holds-steady-at-15) (2025 data).
 - **Uneven adoption.** According to [Eurostat](https://ec.europa.eu/eurostat/documents/7870049/23260410/KS-01-26-009-EN-N.pdf), 20% of EU companies with 10 or more employees used AI in 2025, but with a chasm between Denmark (42%) and Romania (5.2%), and between large companies (55%) and small ones (17%).
 
 ## The European champions (and those that leave)
@@ -52,6 +53,18 @@ Without a capital market able to match American cheques, the EU has opted for a 
 - **Tech Sovereignty Package** (June 2026): the Commission proposes tripling data-centre capacity, a *Chips Act 2.0* and an open-source strategy that will need to mobilise some 2,000 million euros of public and private money over seven years.
 
 <figure class="pull"><blockquote><p>So far only about 1,000 million euros of Brussels' share have been committed.</p></blockquote><figcaption><a href="https://www.muycomputerpro.com/2026/07/31/las-gigafabricas-de-ia-europeas-ya-estan-en-marcha" hreflang="es">MuyComputerPro, 31 July 2026</a> (translated from Spanish)</figcaption></figure>
+
+### The missing piece: the software
+
+The machines are already being installed, but the common software that would let the factories work as a network is missing. In early December, EuroHPC [opened a call](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-EUROHPC-2026-AIFSW-15) to build it: an open-source platform covering the whole process, from gathering data to training, fine-tuning and using models, and resting on the [federation platform](https://www.eurohpc-ju.europa.eu/supercomputers/eurohpc-federation-platform_en) meant to connect Europe's supercomputers. The stated aim is to depend less on proprietary software from outside the EU and to avoid being tied to one supplier.
+
+The small print:
+
+- **Only one project** will be funded, with between 5 and 20 million euros, and the EU will pay at most 50% of the costs.
+- The call encourages it to be formed by several AI Factories, through the entities that host them, together with companies (SMEs and start-ups included) and, where they add something, research centres.
+- Proposals can be submitted until 6 April 2027.
+
+It is a logical step, but a modest one: 20 million against the more than 30,000 million the gigafactories are expected to mobilise. And writing the code is not enough: it has to be maintained and it has to be used.
 
 ## Regulation: Europe relaxes the deadlines
 
@@ -95,8 +108,8 @@ The anecdote that sums it up: the election period forced the BSC to postpone the
 
 ## In short
 
-- **Europe** has talent, efficient companies and public supercomputing, but lacks capital, cheap energy and the ability to keep its companies.
+- **Europe** has talent, efficient companies and public supercomputing, but lacks capital, cheap energy, its own cloud and the ability to keep its companies.
 - **Spain** is at the European average in adoption, stands out in infrastructure (two AI Factories, MareNostrum 5, ALIA) and has an AI unicorn, but ended 2026 without a law to impose penalties.
 - **European regulation** is going ahead, albeit with more relaxed deadlines for high risk.
 
-The challenge for 2027 will be turning announcements into committed money and public infrastructure into real adoption.
+The challenge for 2027 will be turning announcements into committed money, the machines into a working network and public infrastructure into real adoption.

@@ -1,7 +1,7 @@
 ---
 title: "La IA en Europa: Mucho talento, poco capital y una ley en el aire"
 excerpt: "Europa compensa con supercomputación pública y regulación lo que le falta en capital. Dónde queda España y qué es ALIA, la familia de modelos de IA públicos y abiertos adaptados al castellano y a las lenguas cooficiales."
-date: "2027-01-05"
+date: "2027-01-20"
 category: "codigo-y-gestion"
 tags: ["inteligencia-artificial"]
 lang: "es"
@@ -22,6 +22,7 @@ Europa sufre desventajas estructurales:
 
 - **Energía cara.** El [Informe Draghi](https://commission.europa.eu/document/download/97e481fd-2dc3-412d-be4c-f152a8232961_en?filename=The%20future%20of%20European%20competitiveness%20_%20A%20competitiveness%20strategy%20for%20Europe.pdf) constataba en 2024 que la industria europea pagaba por la electricidad entre dos y tres veces lo que se paga en Estados Unidos.
 - **Pocos centros de datos.** Estados Unidos tiene 5.427, más de diez veces que cualquier otro país; la UE suma unos [10 GW de potencia instalada](https://eepublicdownloads.blob.core.windows.net/public-cdn-container/clean-documents/Reports/2026/FINAL_ENTSO-E_Data_Centres_260430.pdf).
+- **Nube ajena.** Buena parte de la IA europea se entrena y funciona en la nube de otros: Amazon, Microsoft y Google suman el 70 % del mercado europeo, y los proveedores europeos se quedan en torno al 15 %, según [Synergy Research](https://www.srgresearch.com/articles/european-cloud-providers-local-market-share-now-holds-steady-at-15) (datos de 2025).
 - **Adopción desigual.** Según [Eurostat](https://ec.europa.eu/eurostat/documents/7870049/23260410/KS-01-26-009-EN-N.pdf), el 20 % de las empresas de la UE con 10 o más empleados usaba IA en 2025, pero con un abismo entre Dinamarca (42 %) y Rumanía (5,2 %), y entre grandes empresas (55 %) y pequeñas (17 %).
 
 ## Los campeones europeos (y los que se van)
@@ -53,6 +54,17 @@ Sin un mercado de capital capaz de igualar los cheques estadounidenses, la UE ha
 
 <figure class="pull"><blockquote><p>Por el momento solo se han comprometido aproximadamente 1.000 millones de euros de la parte que le corresponde a Bruselas.</p></blockquote><figcaption><a href="https://www.muycomputerpro.com/2026/07/31/las-gigafabricas-de-ia-europeas-ya-estan-en-marcha">MuyComputerPro, 31 de julio de 2026</a></figcaption></figure>
 
+### La pieza que falta: el software
+
+Las máquinas ya se están instalando, pero falta el programa común que permita usar las factorías como una red. A principios de diciembre, EuroHPC [abrió una convocatoria](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-EUROHPC-2026-AIFSW-15) para crearlo: una plataforma de código abierto que cubra todo el proceso, desde recoger los datos hasta entrenar, ajustar y usar los modelos, y que se apoye en la [plataforma federada](https://www.eurohpc-ju.europa.eu/supercomputers/eurohpc-federation-platform_en) con la que se quieren conectar los superordenadores europeos. El objetivo declarado es depender menos de programas propietarios de fuera de la UE y no quedar atados a un proveedor.
+
+La letra pequeña:
+
+- Se financiará **un solo proyecto**, con entre 5 y 20 millones de euros, y la UE pondrá como máximo el 50 % de los costes.
+- La convocatoria anima a que lo formen varias AI Factories, a través de las entidades que las alojan, junto con empresas (pymes y *startups* incluidas) y, cuando aporten, centros de investigación.
+- Las propuestas se pueden presentar hasta el 6 de abril de 2027.
+
+Es un paso lógico, pero modesto: 20 millones frente a los más de 30.000 que se esperan movilizar para las gigafactorías. Y escribir el código no basta: hay que mantenerlo y conseguir que se use.
 ## Regulación: Europa afloja los plazos
 
 El **Reglamento Europeo de IA** (*AI Act*) sigue en marcha, pero el **Ómnibus Digital**, en vigor desde el 27 de julio de 2026, cambió el calendario. El cambio no está libre de controversia: como advierte [Carlos Alberto Saiz Peña en una tribuna de El Confidencial](https://www.elconfidencial.com/tecnologia/tribuna/2026-09-08/omnibus-digital-mas-tiempo-no-menos-exigencia_4419026/), aplazar una fecha en el calendario no es aplazar un riesgo. Así queda:
@@ -95,8 +107,8 @@ La anécdota que lo resume: el periodo electoral obligó al BSC a aplazar la ina
 
 ## En resumen
 
-- **Europa** tiene talento, empresas eficientes y supercomputación pública, pero le faltan capital, energía barata y capacidad para retener a sus empresas.
+- **Europa** tiene talento, empresas eficientes y supercomputación pública, pero le faltan capital, energía barata, nube propia y capacidad para retener a sus empresas.
 - **España** está en la media europea en adopción, destaca en infraestructura (dos AI Factories, [MareNostrum 5](https://www.eldiario.es/tecnologia/nuevo-supercomputador-marenostrum-5-mayor-inversion-cientifica-europea-espana_1_10785043.html), ALIA) y cuenta con un unicornio de IA, pero cerró 2026 sin ley sancionadora.
 - **La regulación** europea sigue adelante, aunque con plazos más relajados para el alto riesgo.
 
-El reto de 2027 será convertir los anuncios en dinero comprometido y la infraestructura pública en adopción real.
+El reto de 2027 será convertir los anuncios en dinero comprometido, las máquinas en una red que funcione y la infraestructura pública en adopción real.
