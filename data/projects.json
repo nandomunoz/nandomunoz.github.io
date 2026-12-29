@@ -39,6 +39,38 @@
     }
   },
   {
+    "id": "miuraskills",
+    "name": "Miura Skills",
+    "year": 2026,
+    "tech": [
+      "Vue",
+      "Vite",
+      "LUZ"
+    ],
+    "demo": "https://nandomunoz.com/miuraskills/",
+    "repo": "https://github.com/nandomunoz/miuraskills",
+    "es": {
+      "kicker": "Skills para agentes de IA",
+      "body": [
+        "Una colección de skills para agentes de IA, gratis y con el código a la vista. Una skill es una carpeta con instrucciones que el agente lee cuando las necesita: le enseña a hacer una tarea concreta, siempre de la misma manera.",
+        "Cada skill tiene su página con un prompt: lo copias, lo pegas en tu agente y él descarga los archivos, los guarda en su carpeta de skills y te explica cómo se usa. Funciona con los agentes que usan carpetas de skills y pueden guardar archivos en tu ordenador, como Claude Code; un chat que solo contesta con texto no puede instalarlas.",
+        "De momento hay tres. /illo te pregunta por tu plan hasta que no queda nada por suponer, y está inspirada en grill-me, de Matt Pocock. /16-61 revisa si alguien de 16 años y alguien de 61 entienden y usan bien tu proyecto. /video convierte una idea, un texto o una web en un vídeo animado de menos de minuto y medio que explica una sola cosa.",
+        "La web está hecha con Vue y LUZ, en español, inglés y árabe. Cada skill lleva un vídeo de ejemplo con voz y subtítulos, y una ficha con las licencias de lo que usa y lo que hay que tener instalado. La página, el prompt, el buscador y el sitemap salen de la carpeta de la skill. Todo tiene licencia MIT, salvo las fuentes de los vídeos, que llevan la suya."
+      ],
+      "quote": "Las skills que de verdad necesitas: sencillas, directas y eficaces."
+    },
+    "en": {
+      "kicker": "Skills for AI agents",
+      "body": [
+        "A collection of skills for AI agents, free and with the code in plain sight. A skill is a folder of instructions that the agent reads when it needs them: it teaches the agent to do one task, the same way every time.",
+        "Each skill has its own page with a prompt: you copy it, paste it into your agent, and the agent downloads the files, saves them in its skills folder and tells you how to use the skill. It works with agents that use skills folders and can save files on your computer, such as Claude Code; a chat that only answers with text cannot install them.",
+        "There are three so far. /illo questions you about your plan until nothing is left to assume, and is inspired by grill-me, by Matt Pocock. /16-61 checks whether a 16-year-old and a 61-year-old can both understand and use your project. /video turns an idea, a text or a website into an animated video, under a minute and a half, that explains one thing.",
+        "The site is made with Vue and LUZ, in Spanish, English and Arabic. Each skill comes with an example video with voice and captions, and a sheet with the licences of what it uses and what you need to have installed. The page, the prompt, the search and the sitemap all come from the skill's folder. Everything is under the MIT licence, except the fonts of the videos, which carry their own."
+      ],
+      "quote": "The skills you really need: simple, direct and effective."
+    }
+  },
+  {
     "id": "ikay",
     "name": "IKAY",
     "year": 2020,
