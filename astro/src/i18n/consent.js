@@ -1,5 +1,5 @@
 // The cookie card, its settings and the video gate, in the three languages (plan Phase 9). Ported from the maqueta's
-// shared/consent.js. The site sets no cookies of its own and has no analytics: the one thing to ask about is YouTube, whose
+// shared/consent.js. The site sets no cookies of its own and its visit counter (Cloudflare Web Analytics) stores nothing in the browser: the one thing to ask about is YouTube, whose
 // player (youtube-nocookie.com) and thumbnails (i.ytimg.com) only load when "youtube" is granted.
 export const CT = {
   es: {
@@ -7,7 +7,7 @@ export const CT = {
     text: 'Sin cookies propias. Solo los vídeos de YouTube las usan, si los cargas.',
     policy: 'Política de cookies', policyMore: 'Leer la política de cookies',
     all: 'Aceptar', none: 'Rechazar', choose: 'Ajustes',
-    dialog: 'Ajustes de cookies', dialogText: 'Esta web no usa cookies propias ni cuenta tus visitas. Elige si pueden cargarse vídeos de YouTube:',
+    dialog: 'Ajustes de cookies', dialogText: 'Esta web no usa cookies propias. Elige si pueden cargarse vídeos de YouTube:',
     legend: 'Contenido externo',
     youtube: 'Vídeos de YouTube', youtubeHint: 'El reproductor (youtube-nocookie.com) y las fotos pequeñas de los vídeos (i.ytimg.com), de Google. YouTube puede guardar cookies al reproducir. Tu elección vale 180 días.',
     save: 'Guardar', cancel: 'Cancelar',
@@ -24,7 +24,7 @@ export const CT = {
     text: 'No cookies of our own. Only YouTube videos use them, if you load them.',
     policy: 'Cookie policy', policyMore: 'Read the cookie policy',
     all: 'Accept', none: 'Reject', choose: 'Settings',
-    dialog: 'Cookie settings', dialogText: 'This site sets no cookies of its own and does not count your visits. Choose whether YouTube videos may load:',
+    dialog: 'Cookie settings', dialogText: 'This site sets no cookies of its own. Choose whether YouTube videos may load:',
     legend: 'Outside content',
     youtube: 'YouTube videos', youtubeHint: 'The player (youtube-nocookie.com) and the small pictures of the videos (i.ytimg.com), from Google. YouTube may keep cookies when a video plays. Your choice lasts 180 days.',
     save: 'Save', cancel: 'Cancel',
@@ -41,7 +41,7 @@ export const CT = {
     text: 'لا كوكيز خاصة بنا. فقط فيديوهات YouTube تستخدمها، إن حمّلتها.',
     policy: 'سياسة الكوكيز', policyMore: 'اقرأ سياسة الكوكيز',
     all: 'قبول', none: 'رفض', choose: 'الإعدادات',
-    dialog: 'إعدادات الكوكيز', dialogText: 'لا يستخدم هذا الموقع كوكيز خاصة به ولا يعدّ زياراتك. اختر هل يجوز تحميل فيديوهات YouTube:',
+    dialog: 'إعدادات الكوكيز', dialogText: 'لا يستخدم هذا الموقع كوكيز خاصة به. اختر هل يجوز تحميل فيديوهات YouTube:',
     legend: 'محتوى خارجي',
     youtube: 'فيديوهات YouTube', youtubeHint: 'المشغّل (youtube-nocookie.com) والصور الصغيرة للفيديوهات (i.ytimg.com)، من Google. قد تحفظ YouTube كوكيز عند التشغيل. يسري اختيارك 180 يومًا.',
     save: 'حفظ', cancel: 'إلغاء',

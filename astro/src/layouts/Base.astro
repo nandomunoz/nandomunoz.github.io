@@ -38,6 +38,9 @@ const home = route === 'home' && !inner;
 const url = site + pathFor(lang, route, rest);
 const og = image ?? { src: `/og/${lang}.jpg`, alt: title };
 const ogLocale = { es: 'es_ES', en: 'en_GB', ar: 'ar_SY' } as const;
+// Cloudflare Web Analytics: counts visits with no cookies and nothing stored (i18n/legal/privacy.js tells it). The token is
+// public. Only in the built site, so `astro dev` counts nothing; tools/csp.mjs allows its two addresses.
+const beacon = import.meta.env.PROD && JSON.stringify({ token: '55fcee8c36a04be1a109143abdf4fd49' });
 const feed = (l: Locale) => site + (l === 'es' ? '' : `/${l}`) + '/rss.xml';
 ---
 <!doctype html>
@@ -99,5 +102,6 @@ const feed = (l: Locale) => site + (l === 'es' ? '' : `/${l}`) + '/rss.xml';
       // the featured images play one cycle of dots: only where there are some
       if (document.querySelector('canvas[data-loop]')) import('../scripts/cover-loop.js');
     </script>
+    {beacon && <script is:inline type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={beacon}></script>}
   </body>
 </html>
