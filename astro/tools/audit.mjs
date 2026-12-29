@@ -54,6 +54,8 @@ const browser = await chromium.launch({ executablePath: process.env.CHROMIUM || 
 const newContext = browser.newContext.bind(browser);
 browser.newContext = async (...args) => {
   const ctx = await newContext(...args);
+  // the visit counter gets an empty script: the policy is still checked, and the audit's visits are not counted
+  await ctx.route(/cloudflareinsights\.com/, (r) => r.fulfill({ contentType: 'text/javascript', headers: { 'access-control-allow-origin': '*' }, body: '' }));
   ctx.on('page', (pg) => pg.on('console', (m) => /Content[- ]Security[- ]Policy/i.test(m.text()) && note(false, `CSP violation on ${pg.url()}: ${m.text().slice(0, 200)}`)));
   return ctx;
 };

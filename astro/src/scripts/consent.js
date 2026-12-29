@@ -1,11 +1,12 @@
 // The cookie card (plan Phase 9): LUZ's <luz-cookie-consent> with its markup written here in the three languages
 // and its look in consent.css. Ported from the maqueta's shared/consent.js.
 //
-// The site sets no cookies of its own and has no analytics: the one thing to ask about is YouTube. LUZ's behaviour is
+// The site sets no cookies of its own, and its visit counter (Cloudflare Web Analytics, layouts/Base.astro) stores nothing
+// in the browser, so it does not ask: the one thing to ask about is YouTube. LUZ's behaviour is
 // kept: fixed at the bottom without taking focus (a small card in the corner), Accept and Reject side by side, a choice
 // that closes it at once (a live region says it), the choice in localStorage ("luz-consent", LUZ's own format) for 180
 // days, and the footer's «Ajustes de cookies» button that opens it again. The choices open in a modal <dialog>. No JS →
-// no card (and nothing third-party loads either). Besides the card, each post's video asks in its own gate (video.js).
+// no card (and no YouTube either). Besides the card, each post's video asks in its own gate (video.js).
 // LUZ stores the policy version with each choice but never compares it, so nothing promises that a changed policy asks again.
 //
 //   import { allowed, grant, CT, POLICY } from './consent.js';

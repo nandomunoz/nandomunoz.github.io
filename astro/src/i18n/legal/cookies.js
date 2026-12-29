@@ -2,7 +2,8 @@
 // Written so that a twelve-year-old and a seventy-year-old both follow it:
 // short sentences, one idea each, no legal or technical words without
 // saying what they mean. It tells only what the site really does (see
-// shared/consent.js): no cookies of its own, one note in the browser with the
+// shared/consent.js): no cookies of its own, visits counted with Cloudflare Web
+// Analytics (layouts/Base.astro), which stores nothing in the browser, one note in the browser with the
 // choice about YouTube (180 days), another with the colour mode (only if the
 // button is pressed), YouTube only when allowed. It promises nothing the code
 // does not do: the stored policy version is NOT compared, so it must not say
@@ -15,7 +16,7 @@
 //         and the button that opens the settings · { table: { label, head, rows } }
 //
 // Contact address: hola@soynando.com (owner, 2026-11-18). ⟦…⟧ would mark anything else only the owner knows: do not publish with it.
-export const UPDATED = '2026-11-18';
+export const UPDATED = '2026-12-29';
 
 export const POLICY = {
   es: {
@@ -27,7 +28,8 @@ export const POLICY = {
       { glance: [
         ['Cookies de esta web', 'Ninguna'],
         ['Publicidad', 'Ninguna'],
-        ['Contar visitas o seguirte', 'No'],
+        ['Contar visitas', 'Sí, en conjunto y sin cookies'],
+        ['Seguirte', 'No'],
         ['Vídeos de YouTube', 'Solo si tú dices que sí'],
         ['Lo que se guarda', 'Tu respuesta sobre YouTube y, si lo pulsas, el modo de color que elijas']
       ] },
@@ -38,7 +40,8 @@ export const POLICY = {
       { p: 'Sirve para que la web se acuerde de algo la próxima vez que vuelvas. Por ejemplo, de que ya has iniciado sesión. También puede servir para saber por qué páginas te mueves, y eso a veces se usa para enseñarte anuncios.' },
 
       { h: '¿Esta web usa cookies?' },
-      { p: '<strong>No. Esta web no pone ninguna cookie suya.</strong> No hay anuncios, y la web no cuenta tus visitas ni apunta lo que haces.' },
+      { p: '<strong>No. Esta web no pone ninguna cookie suya.</strong> No hay anuncios, y la web no crea un perfil tuyo.' },
+      { p: 'Sí cuento cuántas visitas tiene cada página, con Cloudflare Web Analytics. No usa cookies ni guarda nada en tu aparato, así que no me dice quién eres. Qué datos recibe lo cuento en la <a href="{privacy}">política de privacidad</a>.' },
       { p: 'Las tipografías (los tipos de letra) que ves están guardadas en esta misma web, así que tampoco hace falta pedírselas a Google ni a nadie.' },
 
       { h: 'Lo único que se guarda: tus elecciones' },
@@ -70,6 +73,7 @@ export const POLICY = {
 
       { h: 'Otras cosas de fuera' },
       { ul: [
+        'Mis proyectos dentro de nandomunoz.com (por ejemplo, nandomunoz.com/mockdata/) tampoco ponen cookies propias. Dos de ellos, IKAY y React para torpes, usan servicios que pueden poner las suyas, y solo se cargan si aceptas. Te lo cuento en la <a href="{privacy}">política de privacidad</a>.',
         'Los tuits se enseñan como una tarjeta hecha aquí. No se carga nada de X (Twitter).',
         'Los enlaces a otras webs solo te llevan allí si pulsas. Cada web tiene sus propias normas.',
         'El servicio donde está esta web guarda un registro técnico de cada visita, con la dirección de tu conexión (la IP), para protegerse de ataques y de abusos. Ese registro lo guarda el servicio, no yo. No son cookies.'
@@ -104,7 +108,8 @@ export const POLICY = {
       { glance: [
         ['Cookies from this site', 'None'],
         ['Advertising', 'None'],
-        ['Counting visits or following you', 'No'],
+        ['Counting visits', 'Yes, as totals and without cookies'],
+        ['Following you', 'No'],
         ['YouTube videos', 'Only if you say yes'],
         ['What is stored', 'Your answer about YouTube and, if you press it, the colour mode you pick']
       ] },
@@ -115,7 +120,8 @@ export const POLICY = {
       { p: 'It lets the website remember something next time you come back. For example, that you are already signed in. It can also be used to know which pages you visit, and that is sometimes used to show you adverts.' },
 
       { h: 'Does this site use cookies?' },
-      { p: '<strong>No. This site sets no cookies of its own.</strong> There are no adverts, and the site does not count your visits or write down what you do.' },
+      { p: '<strong>No. This site sets no cookies of its own.</strong> There are no adverts, and the site does not build a profile of you.' },
+      { p: 'I do count how many visits each page gets, with Cloudflare Web Analytics. It uses no cookies and keeps nothing on your device, so it does not tell me who you are. The data it receives is explained in the <a href="{privacy}">privacy policy</a>.' },
       { p: 'The typefaces (fonts) you see are kept on this same site, so there is no need to ask Google or anyone else for them either.' },
 
       { h: 'The only things kept: your choices' },
@@ -147,6 +153,7 @@ export const POLICY = {
 
       { h: 'Other things from outside' },
       { ul: [
+        'My projects inside nandomunoz.com (for example, nandomunoz.com/mockdata/) set no cookies of their own either. Two of them, IKAY and React para torpes, use services that may set theirs, and they load only if you accept. The <a href="{privacy}">privacy policy</a> tells you more.',
         'Tweets are shown as a card made here. Nothing is loaded from X (Twitter).',
         'Links to other websites only take you there if you press them. Each website has its own rules.',
         'The service where this site is hosted keeps a technical record of every visit, including your connection’s address (the IP), to protect itself from attacks and abuse. The service keeps that record, not me. These are not cookies.'
@@ -181,7 +188,8 @@ export const POLICY = {
       { glance: [
         ['كوكيز هذا الموقع', 'لا توجد'],
         ['الإعلانات', 'لا توجد'],
-        ['عدّ الزيارات أو تتبّعك', 'لا'],
+        ['عدّ الزيارات', 'نعم، بأرقام إجمالية ودون كوكيز'],
+        ['تتبّعك', 'لا'],
         ['فيديوهات YouTube', 'فقط إذا وافقت'],
         ['ما يُحفظ', 'اختيارك بخصوص YouTube، ووضع الألوان الذي تختاره إن ضغطت على زرّه']
       ] },
@@ -192,7 +200,8 @@ export const POLICY = {
       { p: 'تساعد الموقع على تذكّر شيء ما عند عودتك في المرة القادمة، مثل أنك سجّلت الدخول من قبل. وقد تُستخدم أيضًا لمعرفة الصفحات التي تزورها، وهذا يُستخدم أحيانًا لعرض إعلانات عليك.' },
 
       { h: 'هل يستخدم هذا الموقع الكوكيز؟' },
-      { p: '<strong>لا. هذا الموقع لا يضع أي كوكيز خاصة به.</strong> لا توجد إعلانات، والموقع لا يعدّ زياراتك ولا يسجّل ما تفعله.' },
+      { p: '<strong>لا. هذا الموقع لا يضع أي كوكيز خاصة به.</strong> لا توجد إعلانات، والموقع لا ينشئ ملفًا عنك.' },
+      { p: 'لكنني أعدّ زيارات كل صفحة بخدمة Cloudflare Web Analytics. وهي لا تستخدم الكوكيز ولا تحفظ شيئًا على جهازك، فلا تخبرني من أنت. والبيانات التي تتلقاها موضّحة في <a href="{privacy}">سياسة الخصوصية</a>.' },
       { p: 'الخطوط (أشكال الحروف) التي تراها محفوظة في هذا الموقع نفسه، فلا حاجة إلى طلبها من Google ولا من أي جهة أخرى.' },
 
       { h: 'الشيء الوحيد الذي يُحفظ: اختياراتك' },
@@ -224,6 +233,7 @@ export const POLICY = {
 
       { h: 'أشياء أخرى من الخارج' },
       { ul: [
+        'مشاريعي داخل nandomunoz.com (مثل nandomunoz.com/mockdata/) لا تضع كوكيز خاصة بها أيضًا. ويستخدم اثنان منها، IKAY وReact para torpes، خدمات قد تضع كوكيز خاصة بها، ولا تُحمَّل إلا إذا وافقت. التفاصيل في <a href="{privacy}">سياسة الخصوصية</a>.',
         'التغريدات تُعرض على شكل بطاقة مصنوعة هنا. ولا يُحمَّل أي شيء من X (Twitter).',
         'الروابط إلى مواقع أخرى لا تنقلك إليها إلا إذا ضغطت عليها. ولكل موقع قواعده الخاصة.',
         'الخدمة التي يُستضاف عليها هذا الموقع تحتفظ بسجلّ تقني لكل زيارة، يتضمن عنوان اتصالك (IP)، لتحمي نفسها من الهجمات وسوء الاستخدام. هذا السجل تحتفظ به الخدمة، لا أنا. وهو ليس كوكيز.'

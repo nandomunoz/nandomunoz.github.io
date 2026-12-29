@@ -31,7 +31,7 @@ const slug = (s: string) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,
       {T.blocks.map((x: any) => {
         if (x.h) return <h2 id={slug(x.h) || undefined}>{x.h}</h2>;
         if (x.p) return <p set:html={fill(x.p)} />;
-        if (x.ul) return <ul>{x.ul.map((li: string) => <li set:html={li} />)}</ul>;
+        if (x.ul) return <ul>{x.ul.map((li: string) => <li set:html={fill(li)} />)}</ul>;
         if (x.glance) return <dl class="glance">{x.glance.map(([k, v]: string[]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl>;
         if (x.table) return (
           <div class="legal__table" role="region" tabindex="0" aria-label={x.table.label}>
