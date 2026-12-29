@@ -25,6 +25,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nandomunoz.github.io/proyectos/luz/"/>
   </url>
   <url>
+    <loc>https://nandomunoz.github.io/proyectos/miuraskills/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nandomunoz.github.io/proyectos/miuraskills/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nandomunoz.github.io/projects/miuraskills/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nandomunoz.github.io/proyectos/miuraskills/"/>
+  </url>
+  <url>
+    <loc>https://nandomunoz.github.io/projects/miuraskills/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nandomunoz.github.io/proyectos/miuraskills/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nandomunoz.github.io/projects/miuraskills/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nandomunoz.github.io/proyectos/miuraskills/"/>
+  </url>
+  <url>
     <loc>https://nandomunoz.github.io/proyectos/ikay/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://nandomunoz.github.io/proyectos/ikay/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nandomunoz.github.io/projects/ikay/"/>

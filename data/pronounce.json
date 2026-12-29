@@ -116,7 +116,20 @@
     "build": "bild",
     "app": "ap",
     "LM Studio": "ele eme Estudio",
-    "Vanilla JS": "Vanila yei es"
+    "Vanilla JS": "Vanila yei es",
+    "Miura Skills": "Miura Esquils",
+    "Skills": "Esquils",
+    "skills": "esquils",
+    "skill": "esquil",
+    "prompt": "prónt",
+    "Claude Code": "Clod Coud",
+    "Vue": "Viu",
+    "sitemap": "sáitmap",
+    "grill-me": "gril mi",
+    "Matt Pocock": "Mat Pócoc",
+    "/illo": "illo",
+    "/16-61": "dieciséis sesenta y uno",
+    "/video": "vídeo"
   },
   "en": {
     "Fernando Muñoz": "Fernando Moonyoth",
@@ -161,6 +174,11 @@
     "nandomunoz": "nando Moonyoth",
     "soynandomunoz": "soy nando Moonyoth",
     "MockData": "Mock Data",
-    "AGPL": "A G P L"
+    "AGPL": "A G P L",
+    "Miura": "Mee-oo-rah",
+    "Vue": "view",
+    "/illo": "eeyo",
+    "/16-61": "sixteen sixty-one",
+    "/video": "video"
   }
 }

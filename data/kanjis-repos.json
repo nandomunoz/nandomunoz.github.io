@@ -1,7 +1,7 @@
 {
   "source": "gh repo list nandomunoz (nombre, descripción, lenguaje y topics; no se ha leído el código)",
   "note": "inferred: true = el repo no tiene descripción y el kanji se ha elegido por el nombre y el lenguaje",
-  "count": 63,
+  "count": 64,
   "repos": [
     {
       "repo": "nandomunoz.github.io",
@@ -48,6 +48,30 @@
         "text": "光明",
         "romaji": "kōmyō",
         "meaning": "claridad, esperanza"
+      }
+    },
+    {
+      "repo": "miuraskills",
+      "url": "https://github.com/nandomunoz/miuraskills",
+      "fork": false,
+      "archived": false,
+      "inferred": false,
+      "kanji": {
+        "char": "技",
+        "on": [
+          "gi"
+        ],
+        "kun": [
+          "waza"
+        ],
+        "meaning": "habilidad, técnica",
+        "meaning_en": "skill, technique",
+        "reason": "Es literalmente «skill»: cada carpeta enseña una habilidad a un agente de IA"
+      },
+      "alternative": {
+        "text": "闘牛",
+        "romaji": "tōgyū",
+        "meaning": "toreo, por el toro de la portada"
       }
     },
     {

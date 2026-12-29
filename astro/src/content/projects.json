@@ -65,8 +65,65 @@
     }
   },
   {
-    "id": "ikay",
+    "id": "miuraskills",
     "order": 2,
+    "hidden": false,
+    "featured": true,
+    "name": "Miura Skills",
+    "year": 2026,
+    "tech": [
+      "Vue",
+      "Vite",
+      "LUZ"
+    ],
+    "demo": "https://nandomunoz.com/miuraskills/",
+    "repo": "https://github.com/nandomunoz/miuraskills",
+    "kanji": {
+      "char": "技",
+      "meaning": {
+        "es": "habilidad",
+        "en": "skill",
+        "ar": "مهارة"
+      }
+    },
+    "shot": {
+      "src": "../assets/projects/miuraskills.jpg",
+      "tone": "../assets/projects/miuraskills.tone.webp"
+    },
+    "es": {
+      "kicker": "Skills para agentes de IA",
+      "body": [
+        "Una colección de skills para agentes de IA, gratis y con el código a la vista. Una skill es una carpeta con instrucciones que el agente lee cuando las necesita: le enseña a hacer una tarea concreta, siempre de la misma manera.",
+        "Cada skill tiene su página con un prompt: lo copias, lo pegas en tu agente y él descarga los archivos, los guarda en su carpeta de skills y te explica cómo se usa. Funciona con los agentes que usan carpetas de skills y pueden guardar archivos en tu ordenador, como Claude Code; un chat que solo contesta con texto no puede instalarlas.",
+        "De momento hay tres. /illo te pregunta por tu plan hasta que no queda nada por suponer, y está inspirada en grill-me, de Matt Pocock. /16-61 revisa si alguien de 16 años y alguien de 61 entienden y usan bien tu proyecto. /video convierte una idea, un texto o una web en un vídeo animado de menos de minuto y medio que explica una sola cosa.",
+        "La web está hecha con Vue y LUZ, en español, inglés y árabe. Cada skill lleva un vídeo de ejemplo con voz y subtítulos, y una ficha con las licencias de lo que usa y lo que hay que tener instalado. La página, el prompt, el buscador y el sitemap salen de la carpeta de la skill. Todo tiene licencia MIT, salvo las fuentes de los vídeos, que llevan la suya."
+      ],
+      "quote": "Las skills que de verdad necesitas: sencillas, directas y eficaces."
+    },
+    "en": {
+      "kicker": "Skills for AI agents",
+      "body": [
+        "A collection of skills for AI agents, free and with the code in plain sight. A skill is a folder of instructions that the agent reads when it needs them: it teaches the agent to do one task, the same way every time.",
+        "Each skill has its own page with a prompt: you copy it, paste it into your agent, and the agent downloads the files, saves them in its skills folder and tells you how to use the skill. It works with agents that use skills folders and can save files on your computer, such as Claude Code; a chat that only answers with text cannot install them.",
+        "There are three so far. /illo questions you about your plan until nothing is left to assume, and is inspired by grill-me, by Matt Pocock. /16-61 checks whether a 16-year-old and a 61-year-old can both understand and use your project. /video turns an idea, a text or a website into an animated video, under a minute and a half, that explains one thing.",
+        "The site is made with Vue and LUZ, in Spanish, English and Arabic. Each skill comes with an example video with voice and captions, and a sheet with the licences of what it uses and what you need to have installed. The page, the prompt, the search and the sitemap all come from the skill's folder. Everything is under the MIT licence, except the fonts of the videos, which carry their own."
+      ],
+      "quote": "The skills you really need: simple, direct and effective."
+    },
+    "ar": {
+      "kicker": "مهارات لوكلاء الذكاء الاصطناعي",
+      "body": [
+        "مجموعة من المهارات (skills) لوكلاء الذكاء الاصطناعي، مجانية وشيفرتها متاحة للجميع. المهارة مجلد فيه تعليمات يقرؤها الوكيل عندما يحتاج إليها: تعلّمه كيف ينجز مهمة محددة بالطريقة نفسها في كل مرة.",
+        "لكل مهارة صفحة فيها موجّه: تنسخه وتلصقه في وكيلك، فينزّل الملفات ويحفظها في مجلد المهارات ويشرح لك طريقة الاستخدام. تعمل مع الوكلاء الذين يستخدمون مجلدات المهارات ويمكنهم حفظ ملفات على جهازك، مثل Claude Code؛ أما المحادثة التي تجيب بالنص فقط فلا يمكنها تثبيتها.",
+        "عددها ثلاث حتى الآن. ⁦/illo⁩ تسألك عن خطتك حتى لا يبقى فيها شيء متروك للتخمين، وهي مستوحاة من grill-me لـ Matt Pocock. و⁦/16-61⁩ تراجع مشروعك لتعرف هل يفهمه ويستخدمه بسهولة من عمره 16 عامًا ومن عمره 61 عامًا. و⁦/video⁩ تحوّل فكرة أو نصًا أو موقعًا إلى فيديو متحرك مدته أقل من دقيقة ونصف يشرح شيئًا واحدًا.",
+        "الموقع مبني بـ Vue و LUZ، بالإسبانية والإنجليزية والعربية. ومع كل مهارة فيديو توضيحي بصوت وترجمة نصية، وبطاقة تذكر رخص ما تستخدمه وما يجب تثبيته. وتُستخرج الصفحة والموجّه والبحث وخريطة الموقع من مجلد المهارة. كل شيء برخصة MIT، ما عدا خطوط الفيديوهات، فلها رخصتها الخاصة."
+      ],
+      "quote": "المهارات التي تحتاجها حقًا: بسيطة ومباشرة وفعّالة."
+    }
+  },
+  {
+    "id": "ikay",
+    "order": 3,
     "hidden": false,
     "featured": true,
     "name": "IKAY",
@@ -130,7 +187,7 @@
   },
   {
     "id": "on-device-ai",
-    "order": 3,
+    "order": 4,
     "hidden": false,
     "featured": true,
     "name": "On-Device AI",
@@ -246,7 +303,7 @@
   },
   {
     "id": "quien-canta-hoy",
-    "order": 4,
+    "order": 5,
     "hidden": false,
     "featured": true,
     "name": "¿Quién canta hoy?",
@@ -312,7 +369,7 @@
   },
   {
     "id": "streetcai",
-    "order": 5,
+    "order": 6,
     "hidden": false,
     "featured": true,
     "name": "Street Cai",
@@ -372,7 +429,7 @@
   },
   {
     "id": "cole",
-    "order": 6,
+    "order": 7,
     "hidden": false,
     "featured": true,
     "name": "Cole",
@@ -433,7 +490,7 @@
   },
   {
     "id": "mockdata",
-    "order": 7,
+    "order": 8,
     "hidden": false,
     "featured": false,
     "name": "MockData",
@@ -491,7 +548,7 @@
   },
   {
     "id": "ares-api",
-    "order": 8,
+    "order": 9,
     "hidden": false,
     "featured": false,
     "name": "Ares API",
@@ -544,7 +601,7 @@
   },
   {
     "id": "toolbar-aem",
-    "order": 9,
+    "order": 10,
     "hidden": false,
     "featured": true,
     "name": "Toolbar AEM",
@@ -597,7 +654,7 @@
   },
   {
     "id": "accesibilidad",
-    "order": 10,
+    "order": 11,
     "hidden": false,
     "featured": false,
     "name": "Acme Studio",
@@ -651,7 +708,7 @@
   },
   {
     "id": "libros-del-mundo",
-    "order": 11,
+    "order": 12,
     "hidden": false,
     "featured": false,
     "name": "Libros del mundo",
@@ -699,7 +756,7 @@
   },
   {
     "id": "string-transformer",
-    "order": 12,
+    "order": 13,
     "hidden": false,
     "featured": true,
     "name": "String Transformer",
@@ -829,7 +886,7 @@
   },
   {
     "id": "js-subtype",
-    "order": 13,
+    "order": 14,
     "hidden": false,
     "featured": false,
     "name": "js-subtype",
@@ -878,7 +935,7 @@
   },
   {
     "id": "kong-sole",
-    "order": 14,
+    "order": 15,
     "hidden": false,
     "featured": false,
     "name": "kong.sole",
@@ -933,7 +990,7 @@
   },
   {
     "id": "react-para-torpes",
-    "order": 15,
+    "order": 16,
     "hidden": false,
     "featured": false,
     "name": "React para torpes",
