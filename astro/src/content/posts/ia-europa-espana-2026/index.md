@@ -16,7 +16,7 @@ El mapa mundial de la inteligencia artificial ya no es solo Silicon Valley. Hoy 
 
 La diferencia de dinero es abrumadora. Según el [Stanford AI Index 2026](https://hai.stanford.edu/assets/files/ai_index_report_2026.pdf), la inversión privada mundial en IA creció un 127,5 % en 2025, hasta 344.660 millones de dólares. Estados Unidos se llevó 285.880 millones (casi el 83 %), Europa 20.920 millones y China 12.410 millones declarados, una cifra que deja fuera los enormes fondos públicos de Pekín.
 
-Y, sin embargo, el dinero no lo explica todo. China lanzó 35 modelos notables en 2025 frente a los 59 de Estados Unidos, y en marzo de 2026 la ventaja del mejor modelo estadounidense sobre el chino se había reducido a un 2,7 % en la clasificación Arena. Es la **paradoja del 23 a 1**: veintitrés veces más inversión privada para una ventaja mínima.
+Y, sin embargo, el dinero no lo explica todo. China lanzó 35 modelos notables en 2025 frente a los 59 de Estados Unidos, y en marzo de 2026 la ventaja del mejor modelo estadounidense sobre el chino se había reducido a un 2,7 % en la [clasificación Arena](https://arena.ai/how-it-works). Es la **paradoja del 23 a 1**: veintitrés veces más inversión privada para una ventaja mínima.
 
 Europa sufre desventajas estructurales:
 

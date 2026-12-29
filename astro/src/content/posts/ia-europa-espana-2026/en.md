@@ -16,7 +16,7 @@ The world map of artificial intelligence is no longer just Silicon Valley. Today
 
 The gap in money is overwhelming. According to the [Stanford AI Index 2026](https://hai.stanford.edu/assets/files/ai_index_report_2026.pdf), global private investment in AI grew by 127.5% in 2025, to 344,660 million dollars. The United States took 285,880 million (almost 83%), Europe 20,920 million and China 12,410 million declared, a figure that leaves out Beijing's enormous public funds.
 
-And yet money does not explain everything. China released 35 notable models in 2025 against 59 from the United States, and by March 2026 the lead of the best American model over the Chinese one had shrunk to 2.7% in the Arena ranking. It is the **23-to-1 paradox**: twenty-three times more private investment for a minimal lead.
+And yet money does not explain everything. China released 35 notable models in 2025 against 59 from the United States, and by March 2026 the lead of the best American model over the Chinese one had shrunk to 2.7% in the [Arena ranking](https://arena.ai/how-it-works). It is the **23-to-1 paradox**: twenty-three times more private investment for a minimal lead.
 
 Europe suffers structural disadvantages:
 
